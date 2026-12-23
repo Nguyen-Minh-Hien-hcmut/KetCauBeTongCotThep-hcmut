@@ -5,7 +5,7 @@ const { CH, DE, DANG, NHOM, GOI, BUOC, TRANG, BAI, THI, GOC, KY, IN } = window.D
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const khung = $('#khung');
 const REPO = CH.repo;
-const goc = /github\.io$|^localhost$|^127\.|^$/.test(location.hostname) ? '' : REPO;
+const goc = !window.LE && /github\.io$|^localhost$|^127\.|^$/.test(location.hostname) ? '' : REPO;
 const LE = window.LE && !REPO; // bản một file, không có địa chỉ web: không dẫn tới PDF
 
 /* ---- lưu trạng thái ---- */
