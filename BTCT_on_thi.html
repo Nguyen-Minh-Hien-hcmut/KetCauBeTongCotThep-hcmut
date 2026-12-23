@@ -1846,7 +1846,8 @@ const nguon = id => /^c\d$/.test(id) ? SLIDE : id === 'bangthep' ? 'Người so�
 /* sách Võ Bá Tầm: trang PDF = trang in trừ 2 */
 const VBT = [['Uốn, chữ nhật', 61], ['Bài tập chữ nhật', 70], ['Chữ T', 88], ['Lực cắt', 120], ['Bài tập cắt', 133], ['Nén đúng tâm', 161], ['Nén lệch tâm', 171], ['Biểu đồ tương tác', 209], ['Kéo', 223], ['Nứt, võng', 237], ['Uốn xoắn', 264]];
 const kd = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase(), html = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-let goc = '', ngoai = '', co = 100, tim = '', quanSat = null;
+let goc = '', ngoai = '', co = 100, tim = '', quanSat = null, rongCu = innerWidth, xoay = () => {};
+addEventListener('resize', () => { if (innerWidth !== rongCu) { rongCu = innerWidth; xoay(); } });
 const lk = (id, n) => `${ngoai}#tai-lieu-${id}${n ? '-' + n : ''}"${ngoai ? ' target="_blank" rel="noopener' + '"' : ''}`; // kèm luôn dấu đóng của href
 const A = (id, n, ruot, lop = 'lk') => `<a class="${lop}" href="${lk(id, n)}>${ruot}</a>`;
 
@@ -1896,6 +1897,7 @@ function doc(khung, id, n) {
   quanSat = new IntersectionObserver(es => { if (Date.now() < gio) return; const e = es.find(x => x.isIntersecting); if (e && document.activeElement !== o) { o.value = e.target.dataset.n; history.replaceState(null, '', `#tai-lieu-${id}-${o.value}`); } }, { rootMargin: '-35% 0px -60% 0px' });
   khung.querySelectorAll('figure').forEach(f => quanSat.observe(f)); khung.diTrang = d => di(+o.value + d, true); o.onchange = () => di(+o.value || 1); o.onfocus = () => o.select();
   requestAnimationFrame(() => di(n));
+  xoay = () => { if (!document.contains(o)) return; gio = Date.now() + 700; clearTimeout(doc.t); doc.t = setTimeout(() => di(+o.value || 1), 150); }; // xoay máy hay đổi cỡ cửa sổ vẫn ở đúng trang
 }
 /* gọi từ app.js. Trả về true nếu đang mở một cuốn */
 window.TU_SACH = {
