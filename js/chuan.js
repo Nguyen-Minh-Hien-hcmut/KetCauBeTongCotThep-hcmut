@@ -21,7 +21,9 @@
      d.tach = mã bước mở đầu phần sau: dạng dài thành hai cặp trang, số bước vẫn chạy liền. d.mauThem = mẫu cho nhánh khác, mỗi mẫu một trang. */
   const T = [], them = x => T.push(Object.assign({ so: T.length + 1, tk: '' }, x)), dem = () => them({ loai: 'trong', nhom: 'phu', ten: 'Ghi chú' }), trBai = {};
   them({ id: 'mucluc', loai: 'mucluc', nhom: 'nen', ten: 'Đề hỏi gì thì mở trang đó', tk: 'mục lục chia thời gian' });
-  D.SOLIEU.forEach(x => them({ nhom: 'tra', ...x, loai: 'html' }));
+  /* trang chữ: mục có cung:1 nằm chung trang với mục ngay trước, vẫn gọi được bằng {tr:id} riêng */
+  const themChu = (ds, nhom) => ds.forEach(x => { const c = T[T.length - 1]; if (!x.cung) return them({ nhom, ...x, loai: 'html', ids: [x.id] }); c.ids.push(x.id); c.ten = c.tenChung || c.ten; c.tk += ' ' + x.ten + ' ' + (x.tk || ''); c.html = (c.ids.length === 2 && c.muc ? `<h2 class="mucphu">${c.muc}</h2>` : '') + c.html + `<h2 class="mucphu">${x.muc || x.ten}</h2>` + x.html; });
+  themChu(D.SOLIEU, 'tra');
   if (T.length % 2 === 0) dem();
   D.DANG.forEach(d => {
     d.tr = T.length + 1; const tk = `${d.tk || ''} ${d.hoi || ''}`, n = d.cach.length, c = d.tach ? d.cach.findIndex(x => x.id === d.tach) : 0; if (d.tach && c < 1) loi(`Dạng ${d.id}: tach không đúng bước`);
@@ -30,13 +32,14 @@
       them({ id: d.id + duoi, loai: 'cach', d, k, cuoi: k === doan.length - 1, ds, nhom: d.nhom, ten: `Dạng ${d.so}: ${d.ten}${nhan}`, tk });
       d.mau.forEach(m => (trBai[m] = trBai[m] || []).push(T.length + 1));
       them({ id: d.id + '_mau' + duoi, loai: 'mau', d, k, cuoi: k === doan.length - 1, tu: a + 1, den: b, nhom: d.nhom, ten: `Dạng ${d.so}: bài mẫu${nhan}`, tk }); });
-    d.mauThem.forEach(m => { trBai[m] = [T.length + 1]; them({ id: 'm_' + m, loai: 'mauthem', d, bai: m, nhom: d.nhom, ten: `Dạng ${d.so}: thêm mẫu, ${(D.BAI[m] || {}).nhanhMau || ''}`, tk }); });
+    /* d.mauThem nằm ở tập đề, không in trong tập mang đi thi */
     if (T.length % 2 === 0) dem();
-    d.trs = T.filter(x => x.d === d).map(x => x.so); d.trHoc = T.filter(x => x.d === d && x.loai !== 'mauthem').map(x => x.so);
+    d.trs = T.filter(x => x.d === d).map(x => x.so); d.trHoc = d.trs;
   });
-  D.PHU.forEach(x => { them({ nhom: 'phu', ...x, loai: 'html' }); if (x.bai) { x.bai.forEach(m => { trBai[m] = [T.length + 1]; }); them({ id: x.id + '_mau', loai: 'mauphu', p: x, nhom: 'phu', ten: x.ten.replace('Dự phòng: ', 'Ví dụ: '), tk: x.tk || '' }); } });
-  if (T.length % 2 === 0) dem();
   them({ id: 'cuoi', loai: 'cuoi', nhom: 'nen', ten: 'Soát trước khi nộp', tk: 'soát lỗi' });
+  const trCuoi = T.length; D.trCuoi = trCuoi; /* hết phần chính; sau đây là phần dự phòng, bấm ghim riêng được */
+  if (T.length % 2) dem();
+  themChu(D.PHU, 'phu');
   D.trBai = trBai;
   D.TRANG = T;
   /* bài tập */
@@ -61,12 +64,12 @@
   D.DANG.forEach(d => { if (!tt.includes(d)) { loi(`THUTU thiếu ${d.id}`); tt.push(d); } });
   const thi = Object.entries(D.THI).sort(([, a], [, b]) => (a.thu || 9) - (b.thu || 9)), themB = D.CH.themBai || [], dpB = D.CH.duPhongBai || [];
   let B = [
-    { id: 'b0', nhom: 'nen', ten: 'Làm quen tập', phut: phut(D.CH.phutLamQuen, 1), dang: [], tr: [1, 2, 3], cach: [], bai: D.CH.baiKhoiDong, muc: 'Biết trong tập có gì và nằm ở đâu.', dat: 'Chỉ đúng trang của ba câu hỏi bất kỳ trong 10 giây mỗi câu.', lam: ['<b>Trang 1</b>: đọc bảng “Đề hỏi gì thì mở trang đó”. Đây là trang mở đầu tiên khi nhận đề.', 'Trang 2: hai đề cũ hỏi gì, giải ở trang nào. Trang 3: tìm theo chữ cái.', 'Lật thử tới ba dạng bất kỳ.'] },
+    { id: 'b0', nhom: 'nen', ten: 'Làm quen tập', phut: phut(D.CH.phutLamQuen, 1), dang: [], tr: [1, 2, 3], cach: [], bai: D.CH.baiKhoiDong, muc: 'Biết trong tập có gì và nằm ở đâu.', dat: 'Chỉ đúng trang của ba câu hỏi bất kỳ trong 10 giây mỗi câu.', lam: ['<b>Trang 1</b>: đọc bảng “Đề hỏi gì thì mở trang đó”. Đây là trang mở đầu tiên khi nhận đề.', 'Trang 2: tìm theo chữ cái. Trang 3 đến 5: bảng tra vật liệu, thép, cấu tạo.', `Lật thử tới ba dạng bất kỳ. Phần dự phòng nằm sau trang ${trCuoi}.`] },
     ...tt.map(buocDang),
-    ...(themB.length ? [{ id: 'them', nhom: 'nen', ten: 'Mẫu thêm từ CEAC: các nhánh khác', phut: { du: 60, gon: 60, cuu: 60 }, dang: [], tr: themB.filter(x => trBai[x]).map(x => trBai[x][0]), cach: [], bai: themB, muc: 'Đề thật có thể rơi vào nhánh khác với đề cũ. Phần này cho bạn gặp trước các nhánh đó.', dat: 'Nói đúng nhánh của từng bài trước khi bấm máy.', lam: ['Đọc đề từng bài, nói trước nó rơi vào nhánh nào.', 'Làm tới chỗ chọn nhánh thì dừng, dò trang bài mẫu. Đúng nhánh mới tính tiếp.', 'Không đủ giờ thì bỏ các bài cuối.'] }] : []),
-    ...(dpB.length ? [{ id: 'dp', nhom: 'phu', ten: 'Dự phòng: phần chưa ra trong hai đề cũ', phut: { du: 40, gon: 40, cuu: 40 }, dang: [], tr: T.filter(x => x.loai === 'html' && x.nhom === 'phu').map(x => x.so), cach: [], bai: dpB, muc: 'Chưa ra trong hai đề cũ. Chỉ cần biết trang nào có gì, tới lúc thi thì mở ra làm theo.', dat: 'Lật đúng trang của từng mục trong 10 giây.', lam: ['Đọc tên các bước ở mỗi trang bên trái, chưa cần nhớ công thức.', 'Thử một bài dưới đây bằng cách mở tập làm theo.'] }] : []),
+    ...(themB.length ? [{ id: 'them', nhom: 'nen', ten: 'Mẫu thêm từ CEAC: các nhánh khác', phut: { du: 60, gon: 60, cuu: 60 }, dang: [], tr: [1], cach: [], bai: themB, muc: 'Đề thật có thể rơi vào nhánh khác với đề cũ. Phần này cho bạn gặp trước các nhánh đó.', dat: 'Nói đúng nhánh của từng bài trước khi bấm máy.', lam: ['Đọc đề từng bài, nói trước nó rơi vào nhánh nào.', 'Làm tới chỗ chọn nhánh thì dừng, dò lời giải ở phần D của tập đề. Đúng nhánh mới tính tiếp.', 'Không đủ giờ thì bỏ các bài cuối.'] }] : []),
+    ...(dpB.length ? [{ id: 'dp', nhom: 'phu', ten: 'Dự phòng: phần chưa ra trong hai đề cũ', phut: { du: 40, gon: 40, cuu: 40 }, dang: [], tr: T.filter(x => x.loai === 'html' && x.nhom === 'phu').map(x => x.so), cach: [], bai: dpB, muc: 'Chưa ra trong hai đề cũ. Chỉ cần biết trang nào có gì, tới lúc thi thì mở ra làm theo.', dat: 'Lật đúng trang của từng mục trong 10 giây.', lam: ['Đọc tên các mục ở phần dự phòng, chưa cần nhớ công thức.', 'Thử một bài dưới đây bằng cách mở tập làm theo.'] }] : []),
     ...thi.map(([k, x]) => ({ id: 't_' + k, nhom: 'thi', thi: k, ten: x.ten, phut: { du: x.phut, gon: x.phut, cuu: x.phut }, dang: [...new Set(x.bai.flatMap(b => (D.BAI[b] || { dang: [] }).dang))], tr: [1], cach: [], bai: x.bai, muc: x.ghi || '', dat: 'Từ 70% số điểm.', lam: [] })),
-    { id: 'b10', nhom: 'nen', ten: 'Chốt: chữa lỗi, đọc trang cuối', phut: { du: 15, gon: 15, cuu: 10 }, dang: [], tr: [T.length], cach: [], bai: [], muc: 'Làm lại đúng những ô sai. Không mở dạng mới nữa.', dat: `Đọc xong trang ${T.length}, cất tập vào cặp.`, lam: ['Làm lại phần sai trong danh sách bên cạnh.', `Ghi hai lỗi hay mắc nhất vào trang ${T.length}.`, 'Soạn cặp: tập in, tờ kẹp, máy tính đã thử pin, thẻ sinh viên, bút, thước. Đặt báo thức rồi ngủ.'] }
+    { id: 'b10', nhom: 'nen', ten: 'Chốt: chữa lỗi, đọc trang soát', phut: { du: 15, gon: 15, cuu: 10 }, dang: [], tr: [trCuoi], cach: [], bai: [], muc: 'Làm lại đúng những ô sai. Không mở dạng mới nữa.', dat: `Đọc xong trang ${trCuoi}, cất tập vào cặp.`, lam: ['Làm lại phần sai trong danh sách bên cạnh.', `Ghi hai lỗi hay mắc nhất vào trang ${trCuoi}.`, 'Soạn cặp: tập in, tờ kẹp, máy tính đã thử pin, thẻ sinh viên, bút, thước. Đặt báo thức rồi ngủ.'] }
   ];
   if (D.CH.dongSach || !D.CH.duocMang) { D.CH.duocMang = false; }
   for (const x of D.BUOC || []) { const b = B.find(y => y.id === x.id); b ? Object.assign(b, x) : loi(`BUOC: không có bước ${x.id}`); }
@@ -94,7 +97,7 @@
   };
   D.GOI = (D.CH.goi || []).map(g => ({ ...g, L: D.xepNgay(g.cap) }));
   D.GOI.forEach(g => { if (g.L.bo.some(b => b.dang.length && !b.thi)) loi(`Gói ${g.ten}: bỏ mất dạng ${g.L.bo.map(b => b.id)}`); });
-  D.IN = [['tap.pdf', D.CH.duocMang ? 'Tập mang vào phòng thi' : 'Tập ôn', `${T.length} trang, ${Math.ceil(T.length / 2)} tờ hai mặt. Mở ra là hai trang đối diện: trái là các bước, phải là bài mẫu cùng số bước.`], ['to-kep.pdf', 'Tờ kẹp và lộ trình 1–3 ngày', '1 tờ hai mặt: chỗ dễ sai và câu chữ ở mặt trước, lộ trình ở mặt sau.'], ['de.pdf', 'Bài tập và đề thử tự luyện', `${thi.length} đề 90 phút, bài luyện theo dạng, đáp số và lời giải ở cuối.`]];
+  D.IN = [['tap.pdf', D.CH.duocMang ? 'Tập mang vào phòng thi' : 'Tập ôn', `${T.length} trang, ${Math.ceil(T.length / 2)} tờ hai mặt: ${trCuoi / 2} tờ phần chính, ${Math.ceil((T.length - trCuoi) / 2)} tờ dự phòng ở cuối. Mở ra là hai trang đối diện: trái là các bước, phải là bài mẫu cùng số bước.`], ['to-kep.pdf', 'Tờ kẹp và lộ trình 1–3 ngày', '1 tờ hai mặt: chỗ dễ sai và câu chữ ở mặt trước, lộ trình ở mặt sau.'], ['de.pdf', 'Bài tập và đề thử tự luyện', `${thi.length} đề 90 phút, bài luyện theo dạng, đáp số và lời giải ở cuối.`]];
   /* tham chiếu còn thiếu và {tr:id} */
   const co = (x, noi) => D.BAI[x] || loi(`${noi}: không có bài ${x}`);
   B.forEach(b => b.bai.forEach(x => co(x, 'Bước ' + b.id))); D.DANG.forEach(d => d.mau.forEach(x => co(x, 'Mẫu ' + d.id))); D.CH.giu.forEach(x => D.DANG.some(d => d.id === x) || loi('CH.giu: không có dạng ' + x));
@@ -122,6 +125,6 @@
   const trB = (d, id) => { const x = D.DANG.find(y => y.id === d), b = x && x.cach.find(y => y.id === id); return b ? b.tr : '??'; };
   const trMau = id => { const t = trBai[id]; if (!t) loi(`{trb:${id}}: bài này không nằm trong tập`); return t ? t.join(' và ') : '??'; };
   D.DANG.forEach(d => { d.muc1 = (d.duong || []).map(([a, b]) => { const m = b.match(/\{b:(\w+)\.(\w+)\}/); return m && m[1] === d.id && !/^sang/.test(b) ? [a, trB(m[1], m[2]), b] : null; }).filter(Boolean); });
-  const thay = s => s.replace(/\{tr:(\w+)\}(,? \(?bước )\{b:\1\.(\w+)\}/g, (_, d, g, id) => trB(d, id) + g + soBuoc(d, id)).replace(/\{trb:(\w+)\}/g, (_, id) => trMau(id)).replace(/\{tb:(\w+)\.(\w+)\}/g, (_, d, id) => trB(d, id)).replace(/\{b:(\w+)\.(\w+)\}/g, (_, d, id) => soBuoc(d, id)).replace(/\{tr:(\w+)\}/g, (_, id) => { const t = T.find(x => x.id === id); if (!t) loi(`{tr:${id}}: không có trang này`); return t ? t.so : '??'; }), di = new Set([LOI]);
+  const thay = s => s.replace(/\{tr:(\w+)\}(,? \(?bước )\{b:\1\.(\w+)\}/g, (_, d, g, id) => trB(d, id) + g + soBuoc(d, id)).replace(/\{trb:(\w+)\}/g, (_, id) => trMau(id)).replace(/\{tb:(\w+)\.(\w+)\}/g, (_, d, id) => trB(d, id)).replace(/\{b:(\w+)\.(\w+)\}/g, (_, d, id) => soBuoc(d, id)).replace(/\{tr:(\w+)\}/g, (_, id) => { const t = T.find(x => x.id === id || x.ids && x.ids.includes(id)); if (!t) loi(`{tr:${id}}: không có trang này`); return t ? t.so : '??'; }), di = new Set([LOI]);
   (function duyet(o) { if (!o || typeof o !== 'object' || di.has(o)) return; di.add(o); for (const k in o) typeof o[k] === 'string' ? o[k] = thay(o[k]) : duyet(o[k]); })(D);
 })(window.DL);

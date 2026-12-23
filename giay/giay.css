@@ -78,3 +78,6 @@ ol li{margin-bottom:1.2mm;line-height:1.6}p{line-height:1.45}
 
 .dg-goc p,.dg-goc ol,.dg-goc li{margin-top:3px!important;margin-bottom:3px!important}.dg-goc h2.cl{margin:6px 0 3px!important}.dg-goc .hinh{margin:2px 0!important}
 .lo .dg-goc .hinh2{margin:1mm 0!important}.lo .dg-goc .hinh2 img{max-height:39mm}.lo .dg-goc>img{max-height:31mm}.lo .dg-goc ol.y li{line-height:1.35}
+
+.mucphu{font-size:1.18em;color:#fff;background:var(--m);padding:.6mm 3mm}.quyen{font-size:.88em;border-top:.25mm solid var(--vien);padding-top:1.4mm;color:#444}
+.t[data-so="4"] td{padding:.5mm 1.6mm}

@@ -156,7 +156,7 @@ function veLoTrinh() {
     <p class="mo">Thi ${tenNgay(khoaNgay(gioThi())).toLowerCase()}, ${hh(gioThi())}. Còn <b class="tt" id="con-lai">${con > 0 ? gp(con / 6e4) : 'đã tới giờ'}</b></p>
     <h2>${!k ? 'Xong lộ trình. Cất tập vào cặp, đi thi thôi' : homNay ? 'Làm bước này ngay' : v ? `Bắt đầu từ ${tenNgay(v.d).replace(/^(Hôm|Ngày|Thứ|Chủ)/, x => x.toLowerCase())}` : 'Bước kế tiếp của bạn'}</h2>
     ${k ? `<div class="ke nh-${k.nhom}"><span class="mo">${v ? `${gioChu(v.t)}, ` : ''}${phutB(k0)} phút, ${k.thi ? 'chỉ mở tập giấy' : `mở tập <b class="tt">${tenTrang(k)}</b>`}</span><h3>${k.ten}</h3><p>${M(k.muc)}</p><div class="dong"><a class="nut chinh" href="${lienKet(k)}">${homNay || !v ? 'Bắt đầu' : 'Học trước luôn'}</a><button type="button" class="nut" data-cuon="lap-lich">Lập hoặc sửa lịch học</button></div></div>`
-      : `<div class="ke nh-nen"><p>Đọc lại trang bìa sau của tập trên đường đi. Đừng mở dạng mới.</p><button type="button" class="nut chinh" data-trang="${CUOI}">Xem trang ${CUOI}</button></div>`}
+      : `<div class="ke nh-nen"><p>Đọc lại trang ${window.DL.trCuoi} của tập trên đường đi. Đừng mở dạng mới.</p><button type="button" class="nut chinh" data-trang="${window.DL.trCuoi}">Xem trang ${CUOI}</button></div>`}
   </div>${nha()}</div></section>
   ${S.daBao ? '' : `<div class="bat" role="note"><span><b>Đang bật sẵn:</b> linh vật dưới chân trang, bụi bay nhẹ, đồng hồ 10 giây ở thẻ ôn. Muốn đổi thì bấm nút vàng <b>Tùy chỉnh</b> ở góc trên.</span><button type="button" class="nut nho" id="mo-tuy">Mở Tùy chỉnh</button><button type="button" class="nut nho" id="da-bao">Để nguyên</button></div>`}
   ${veLap()}
