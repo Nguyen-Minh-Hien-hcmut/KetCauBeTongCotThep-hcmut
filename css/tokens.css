@@ -1,0 +1,43 @@
+/* Màu và chất liệu "bê tông cốt thép".
+   Bê tông thô là mặc định, đặt ngay ở :root nên nơi khác (artifact) có đổi data-theme cũng không mất giao diện.
+   Đổi bộ màu bằng data-mau: (trống) bê tông thô | gi: thép gỉ | banve: bản vẽ. data-mode: light | dark.
+   --vang chỉ dùng để TÔ (nút chính, sọc cảnh báo); chữ và viền dùng --accent-primary. */
+:root {
+  /* Cả trang dùng Times New Roman theo yêu cầu của người dùng. */
+  --font-sans: 'Times New Roman', Times, 'Liberation Serif', 'Tinos', 'Noto Serif', serif;
+  --font-mono: var(--font-sans); --font-serif: var(--font-sans); --body-font: var(--font-sans);
+  --bk-navy: #1F2429;
+  --vang: #F5BC0B; --vang-muc: #1B1B1B;
+  --dau-nen: #262A2E; --dau-chu: #F1EFEB;
+
+  --bg-canvas: #CCC8C1; --bg-surface-solid: #F8F6F2; --bg-surface: #F8F6F2; --bg-elevated: #ECE8E1; --bg-input: #FFFFFF; --bg-grid: transparent;
+  --border-subtle: #C5BFB5; --border-strong: #7D7870;
+  --text-primary: #1F2429; --text-secondary: #494E53; --text-muted: #6B6F73;
+  --accent-primary: #1F2429; --accent-primary-ink: #FFFFFF; --accent-soft: #FBE7A8;
+  --shadow-card: 0 1px 0 #fff inset, 0 2px 0 #B3ADA2, 0 6px 14px rgba(40,36,30,.12);
+  --khoan: rgba(60,54,46,.34); --moi-noi: rgba(70,64,56,.20); --bt-nhat: #DAD6CF; --bt: #A9A59D; --bt-dam: #8B877F; --thep: #A8431C;
+
+  --eng-danger: #B42318; --eng-danger-ink: #8F1A11; --eng-danger-bg: #F9DFDB;
+  --eng-pass: #1B6E3C; --eng-pass-ink: #14542D; --eng-pass-bg: #DCEFE1;
+  --eng-weld: #9A6700; --eng-weld-ink: #6E4A00; --eng-weld-bg: #FBE7A8;
+  --na: #1F5A8A; --nb: #6B3FA0; --nc: #A8431C; --nd: #37474F; --nen: #3A4046; --phu: #5C636A; --thi: #8A1C4A;
+}
+[data-mode="dark"] {
+  --bg-canvas: #1B1E21; --bg-surface-solid: #282C30; --bg-surface: #282C30; --bg-elevated: #33383D; --bg-input: #1E2124;
+  --border-subtle: #454B51; --border-strong: #8A9097;
+  --text-primary: #ECE9E3; --text-secondary: #BDBBB5; --text-muted: #94979A;
+  --accent-primary: #F7CB45; --accent-primary-ink: #1B1B1B; --accent-soft: #4A3F1A;
+  --dau-nen: #121416; --dau-chu: #ECE9E3;
+  --shadow-card: 0 1px 0 rgba(255,255,255,.05) inset, 0 2px 0 #0F1113, 0 8px 18px rgba(0,0,0,.35);
+  --khoan: rgba(0,0,0,.55); --moi-noi: rgba(255,255,255,.07); --bt-nhat: #3A4046; --bt: #777B7E; --bt-dam: #5C6165; --thep: #E0763F;
+  --eng-danger: #FF8A80; --eng-danger-ink: #FFB4AC; --eng-danger-bg: #4B2320;
+  --eng-pass: #5CC98A; --eng-pass-ink: #8FE0B0; --eng-pass-bg: #1D3D2A;
+  --eng-weld: #F7CB45; --eng-weld-ink: #F7CB45; --eng-weld-bg: #4A3F1A;
+  --na: #7DB8E8; --nb: #C0A2EC; --nc: #F09A6A; --nd: #B5C0C7; --nen: #C6CCD2; --phu: #AAB4BE; --thi: #F29BBE;
+}
+/* Thép gỉ: nền ấm như tấm thép để ngoài trời */
+[data-mode="light"][data-mau="gi"] { --bg-canvas: #D3BFAE; --bg-surface-solid: #FBF5EF; --bg-surface: #FBF5EF; --bg-elevated: #F0E3D7; --border-subtle: #D2BBA8; --border-strong: #8A6A55; --dau-nen: #4A2415; --vang: #F2A33A; --bt: #B08D77; --bt-dam: #8E6B56; --bt-nhat: #E2CFC0; --text-secondary: #56453B; }
+[data-mode="dark"][data-mau="gi"] { --bg-canvas: #21150F; --bg-surface-solid: #33221A; --bg-surface: #33221A; --bg-elevated: #412C21; --bg-input: #21150F; --border-subtle: #5C4233; --border-strong: #A98670; --dau-nen: #160D08; --vang: #F2A33A; --accent-primary: #F6B45C; --bt: #8C6A56; --bt-dam: #6E5141; --bt-nhat: #4A3327; }
+/* Bản vẽ: giấy can và nét mực xanh */
+[data-mode="light"][data-mau="banve"] { --bg-canvas: #DCE7EE; --bg-surface-solid: #FFFFFF; --bg-surface: #FFFFFF; --bg-elevated: #EDF4F8; --border-subtle: #BBD0DC; --border-strong: #55798C; --dau-nen: #123A54; --bg-grid: rgba(18,58,84,.09); --moi-noi: transparent; --khoan: transparent; --bt-nhat: #E3EEF4; --text-secondary: #3F5361; }
+[data-mode="dark"][data-mau="banve"] { --bg-canvas: #0D2B40; --bg-surface-solid: #123A54; --bg-surface: #123A54; --bg-elevated: #1A4866; --bg-input: #0D2B40; --border-subtle: #2C6385; --border-strong: #8FC1DE; --dau-nen: #081E2D; --bg-grid: rgba(255,255,255,.06); --moi-noi: transparent; --khoan: transparent; --bt-nhat: #1A4866; --text-secondary: #C3D8E4; }

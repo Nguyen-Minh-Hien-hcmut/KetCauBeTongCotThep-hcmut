@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" font-family="Arial, Helvetica, sans-serif" fill="#1F2429">
+<rect x="100.5" y="65.5" width="189.0" height="189.0" fill="#E5E5E5" stroke="#1F2429" stroke-width="1.8"/>
+<rect x="111.5" y="76.5" width="167.0" height="167.0" rx="6" fill="none" stroke="#1F2429" stroke-width="1.6"/>
+<line x1="195.0" y1="262.5" x2="195.0" y2="49.5" stroke="#1F2429" stroke-width="1.0" stroke-dasharray="9 3 2 3"/>
+<polygon points="195.0,41.5 198.6,50.5 191.4,50.5" fill="#1F2429"/>
+<line x1="92.5" y1="160.0" x2="305.5" y2="160.0" stroke="#1F2429" stroke-width="1.0" stroke-dasharray="9 3 2 3"/>
+<polygon points="313.5,160.0 304.5,163.6 304.5,156.4" fill="#1F2429"/>
+<text x="204.0" y="49.5" font-size="14" text-anchor="start">x</text>
+<text x="315.5" y="154.0" font-size="14" text-anchor="middle">y</text>
+<circle cx="123.5" cy="88.5" r="7" fill="#1F2429"/>
+<circle cx="266.5" cy="88.5" r="7" fill="#1F2429"/>
+<circle cx="123.5" cy="160.0" r="7" fill="#1F2429"/>
+<circle cx="266.5" cy="160.0" r="7" fill="#1F2429"/>
+<circle cx="123.5" cy="231.5" r="7" fill="#1F2429"/>
+<circle cx="266.5" cy="231.5" r="7" fill="#1F2429"/>
+<line x1="100.5" y1="284.5" x2="289.5" y2="284.5" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="97.0" y1="288.0" x2="104.0" y2="281.0" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="100.5" y1="254.5" x2="100.5" y2="289.5" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="286.0" y1="288.0" x2="293.0" y2="281.0" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="289.5" y1="254.5" x2="289.5" y2="289.5" stroke="#1F2429" stroke-width="0.6"/>
+<text x="195.0" y="279.5" font-size="14" text-anchor="middle">450</text>
+<line x1="76.5" y1="65.5" x2="76.5" y2="254.5" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="73.0" y1="69.0" x2="80.0" y2="62.0" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="100.5" y1="65.5" x2="71.5" y2="65.5" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="73.0" y1="258.0" x2="80.0" y2="251.0" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="100.5" y1="254.5" x2="71.5" y2="254.5" stroke="#1F2429" stroke-width="0.6"/>
+<text x="71.5" y="160.0" font-size="14" text-anchor="middle" transform="rotate(-90 71.5 160.0)">450</text>
+<line x1="118.5" y1="83.5" x2="86.5" y2="51.5" stroke="#1F2429" stroke-width="0.8"/>
+<text x="83.5" y="48.5" font-size="14" text-anchor="end">3Ø22</text>
+<line x1="271.5" y1="83.5" x2="303.5" y2="51.5" stroke="#1F2429" stroke-width="0.8"/>
+<text x="306.5" y="48.5" font-size="14" text-anchor="start">3Ø22</text>
+</svg>

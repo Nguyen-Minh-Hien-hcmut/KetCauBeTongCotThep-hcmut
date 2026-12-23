@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 290" font-family="Arial, Helvetica, sans-serif" fill="#1F2429">
+<polygon points="28.0,40.0 198.0,40.0 198.0,90.0 144.0,90.0 144.0,210.0 82.0,210.0 82.0,90.0 28.0,90.0" fill="#E5E5E5"/>
+<line x1="28.0" y1="48.0" x2="36.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="28.0" y1="56.0" x2="44.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="28.0" y1="64.0" x2="52.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="28.0" y1="72.0" x2="60.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="36.0" y1="72.0" x2="68.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="44.0" y1="72.0" x2="76.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="52.0" y1="72.0" x2="84.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="60.0" y1="72.0" x2="92.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="68.0" y1="72.0" x2="100.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="76.0" y1="72.0" x2="108.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="84.0" y1="72.0" x2="116.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="92.0" y1="72.0" x2="124.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="100.0" y1="72.0" x2="132.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="108.0" y1="72.0" x2="140.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="116.0" y1="72.0" x2="148.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="124.0" y1="72.0" x2="156.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="132.0" y1="72.0" x2="164.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="140.0" y1="72.0" x2="172.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="148.0" y1="72.0" x2="180.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="156.0" y1="72.0" x2="188.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="164.0" y1="72.0" x2="196.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="172.0" y1="72.0" x2="198.0" y2="46.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="180.0" y1="72.0" x2="198.0" y2="54.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="188.0" y1="72.0" x2="198.0" y2="62.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="196.0" y1="72.0" x2="198.0" y2="70.0" stroke="#1F2429" stroke-width="0.8"/>
+<polygon points="28.0,40.0 198.0,40.0 198.0,90.0 144.0,90.0 144.0,210.0 82.0,210.0 82.0,90.0 28.0,90.0" fill="none" stroke="#1F2429" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="28.0" y1="72.0" x2="198.0" y2="72.0" stroke="#1F2429" stroke-width="1.8"/>
+<circle cx="96.0" cy="192.0" r="6" fill="#1F2429"/>
+<circle cx="130.0" cy="192.0" r="6" fill="#1F2429"/>
+<line x1="28.0" y1="26.0" x2="198.0" y2="26.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="24.5" y1="29.5" x2="31.5" y2="22.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="28.0" y1="40.0" x2="28.0" y2="21.0" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="194.5" y1="29.5" x2="201.5" y2="22.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="198.0" y1="40.0" x2="198.0" y2="21.0" stroke="#1F2429" stroke-width="0.6"/>
+<text x="113.0" y="21.0" font-size="14" text-anchor="middle">b'<tspan dy="3" font-size="10.5">f</tspan></text>
+<line x1="82.0" y1="224.0" x2="144.0" y2="224.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="78.5" y1="227.5" x2="85.5" y2="220.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="82.0" y1="210.0" x2="82.0" y2="229.0" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="140.5" y1="227.5" x2="147.5" y2="220.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="144.0" y1="210.0" x2="144.0" y2="229.0" stroke="#1F2429" stroke-width="0.6"/>
+<text x="113.0" y="239.0" font-size="14" text-anchor="middle">b<tspan dy="3" font-size="10.5">w</tspan></text>
+<line x1="19.0" y1="40.0" x2="19.0" y2="90.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="15.5" y1="43.5" x2="22.5" y2="36.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="28.0" y1="40.0" x2="14.0" y2="40.0" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="15.5" y1="93.5" x2="22.5" y2="86.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="28.0" y1="90.0" x2="14.0" y2="90.0" stroke="#1F2429" stroke-width="0.6"/>
+<text x="14.0" y="65.0" font-size="14" text-anchor="middle" transform="rotate(-90 14.0 65.0)">h'<tspan dy="3" font-size="10.5">f</tspan></text>
+<line x1="207.0" y1="40.0" x2="207.0" y2="72.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="203.5" y1="43.5" x2="210.5" y2="36.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="203.5" y1="75.5" x2="210.5" y2="68.5" stroke="#1F2429" stroke-width="1.4"/>
+<text x="222.0" y="56.0" font-size="14" text-anchor="middle" transform="rotate(-90 222.0 56.0)">x</text>
+<line x1="64.0" y1="40.0" x2="64.0" y2="192.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="60.5" y1="43.5" x2="67.5" y2="36.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="60.5" y1="195.5" x2="67.5" y2="188.5" stroke="#1F2429" stroke-width="1.4"/>
+<text x="59.0" y="116.0" font-size="14" text-anchor="middle" transform="rotate(-90 59.0 116.0)"></text>
+<line x1="59.0" y1="192.0" x2="90.0" y2="192.0" stroke="#1F2429" stroke-width="0.6"/>
+<text x="59.0" y="155.0" font-size="14" text-anchor="middle" transform="rotate(-90 59.0 155.0)">h<tspan dy="3" font-size="10.5">0</tspan></text>
+<polygon points="260.0,40.0 430.0,40.0 430.0,90.0 376.0,90.0 376.0,210.0 314.0,210.0 314.0,90.0 260.0,90.0" fill="#E5E5E5"/>
+<line x1="260.0" y1="48.0" x2="268.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="260.0" y1="56.0" x2="276.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="260.0" y1="64.0" x2="284.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="260.0" y1="72.0" x2="292.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="260.0" y1="80.0" x2="300.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="260.0" y1="88.0" x2="308.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="266.0" y1="90.0" x2="316.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="274.0" y1="90.0" x2="324.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="282.0" y1="90.0" x2="332.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="290.0" y1="90.0" x2="340.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="298.0" y1="90.0" x2="348.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="306.0" y1="90.0" x2="356.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="314.0" y1="90.0" x2="364.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="322.0" y1="90.0" x2="372.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="330.0" y1="90.0" x2="380.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="338.0" y1="90.0" x2="388.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="346.0" y1="90.0" x2="396.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="354.0" y1="90.0" x2="404.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="362.0" y1="90.0" x2="412.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="370.0" y1="90.0" x2="420.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="378.0" y1="90.0" x2="428.0" y2="40.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="386.0" y1="90.0" x2="430.0" y2="46.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="394.0" y1="90.0" x2="430.0" y2="54.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="402.0" y1="90.0" x2="430.0" y2="62.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="410.0" y1="90.0" x2="430.0" y2="70.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="418.0" y1="90.0" x2="430.0" y2="78.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="426.0" y1="90.0" x2="430.0" y2="86.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="314.0" y1="98.0" x2="322.0" y2="90.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="314.0" y1="106.0" x2="330.0" y2="90.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="314.0" y1="114.0" x2="338.0" y2="90.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="314.0" y1="122.0" x2="346.0" y2="90.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="322.0" y1="122.0" x2="354.0" y2="90.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="330.0" y1="122.0" x2="362.0" y2="90.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="338.0" y1="122.0" x2="370.0" y2="90.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="346.0" y1="122.0" x2="376.0" y2="92.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="354.0" y1="122.0" x2="376.0" y2="100.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="362.0" y1="122.0" x2="376.0" y2="108.0" stroke="#1F2429" stroke-width="0.8"/>
+<line x1="370.0" y1="122.0" x2="376.0" y2="116.0" stroke="#1F2429" stroke-width="0.8"/>
+<polygon points="260.0,40.0 430.0,40.0 430.0,90.0 376.0,90.0 376.0,210.0 314.0,210.0 314.0,90.0 260.0,90.0" fill="none" stroke="#1F2429" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="314.0" y1="122.0" x2="376.0" y2="122.0" stroke="#1F2429" stroke-width="1.8"/>
+<circle cx="328.0" cy="192.0" r="6" fill="#1F2429"/>
+<circle cx="362.0" cy="192.0" r="6" fill="#1F2429"/>
+<line x1="260.0" y1="26.0" x2="430.0" y2="26.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="256.5" y1="29.5" x2="263.5" y2="22.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="260.0" y1="40.0" x2="260.0" y2="21.0" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="426.5" y1="29.5" x2="433.5" y2="22.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="430.0" y1="40.0" x2="430.0" y2="21.0" stroke="#1F2429" stroke-width="0.6"/>
+<text x="345.0" y="21.0" font-size="14" text-anchor="middle">b'<tspan dy="3" font-size="10.5">f</tspan></text>
+<line x1="314.0" y1="224.0" x2="376.0" y2="224.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="310.5" y1="227.5" x2="317.5" y2="220.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="314.0" y1="210.0" x2="314.0" y2="229.0" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="372.5" y1="227.5" x2="379.5" y2="220.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="376.0" y1="210.0" x2="376.0" y2="229.0" stroke="#1F2429" stroke-width="0.6"/>
+<text x="345.0" y="239.0" font-size="14" text-anchor="middle">b<tspan dy="3" font-size="10.5">w</tspan></text>
+<line x1="251.0" y1="40.0" x2="251.0" y2="90.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="247.5" y1="43.5" x2="254.5" y2="36.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="260.0" y1="40.0" x2="246.0" y2="40.0" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="247.5" y1="93.5" x2="254.5" y2="86.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="260.0" y1="90.0" x2="246.0" y2="90.0" stroke="#1F2429" stroke-width="0.6"/>
+<text x="246.0" y="65.0" font-size="14" text-anchor="middle" transform="rotate(-90 246.0 65.0)">h'<tspan dy="3" font-size="10.5">f</tspan></text>
+<line x1="439.0" y1="40.0" x2="439.0" y2="122.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="435.5" y1="43.5" x2="442.5" y2="36.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="435.5" y1="125.5" x2="442.5" y2="118.5" stroke="#1F2429" stroke-width="1.4"/>
+<text x="454.0" y="81.0" font-size="14" text-anchor="middle" transform="rotate(-90 454.0 81.0)">x</text>
+<line x1="376.0" y1="122.0" x2="444.0" y2="122.0" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="296.0" y1="40.0" x2="296.0" y2="192.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="292.5" y1="43.5" x2="299.5" y2="36.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="292.5" y1="195.5" x2="299.5" y2="188.5" stroke="#1F2429" stroke-width="1.4"/>
+<text x="291.0" y="116.0" font-size="14" text-anchor="middle" transform="rotate(-90 291.0 116.0)"></text>
+<line x1="291.0" y1="192.0" x2="322.0" y2="192.0" stroke="#1F2429" stroke-width="0.6"/>
+<text x="291.0" y="155.0" font-size="14" text-anchor="middle" transform="rotate(-90 291.0 155.0)">h<tspan dy="3" font-size="10.5">0</tspan></text>
+<text x="115.0" y="258.0" font-size="14" text-anchor="middle" font-weight="bold">x ≤ h'<tspan dy="3" font-size="10.5">f</tspan><tspan dy="-3">: tính như chữ nhật</tspan></text>
+<text x="115.0" y="277.0" font-size="14" text-anchor="middle" font-weight="bold">b'<tspan dy="3" font-size="10.5">f</tspan><tspan dy="-3"> × h</tspan></text>
+<text x="347.0" y="258.0" font-size="14" text-anchor="middle" font-weight="bold">x &gt; h'<tspan dy="3" font-size="10.5">f</tspan><tspan dy="-3">: vùng nén</tspan></text>
+<text x="347.0" y="277.0" font-size="14" text-anchor="middle" font-weight="bold">xuống bụng</text>
+</svg>

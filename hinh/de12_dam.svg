@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 390" font-family="Arial, Helvetica, sans-serif" fill="#1F2429">
+<line x1="60.0" y1="70.0" x2="340.0" y2="70.0" stroke="#1F2429" stroke-width="5"/>
+<polygon points="60.0,72.0 51.0,87.0 69.0,87.0" fill="#fff" stroke="#1F2429" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="46.0" y1="87.0" x2="74.0" y2="87.0" stroke="#1F2429" stroke-width="1.6"/>
+<polygon points="340.0,72.0 331.0,87.0 349.0,87.0" fill="#fff" stroke="#1F2429" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="326.0" y1="92.0" x2="354.0" y2="92.0" stroke="#1F2429" stroke-width="1.6"/>
+<line x1="200.0" y1="18.0" x2="200.0" y2="67.0" stroke="#1F2429" stroke-width="2.6"/>
+<polygon points="200.0,67.0 196.4,58.0 203.6,58.0" fill="#1F2429"/>
+<text x="209.0" y="32.0" font-size="14" text-anchor="start" font-weight="bold">Q = 63 kN</text>
+<text x="46.0" y="62.0" font-size="14" text-anchor="middle">A</text>
+<text x="188.0" y="62.0" font-size="14" text-anchor="middle">B</text>
+<text x="354.0" y="62.0" font-size="14" text-anchor="middle">C</text>
+<line x1="60.0" y1="112.0" x2="340.0" y2="112.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="56.5" y1="115.5" x2="63.5" y2="108.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="336.5" y1="115.5" x2="343.5" y2="108.5" stroke="#1F2429" stroke-width="1.4"/>
+<text x="200.0" y="107.0" font-size="14" text-anchor="middle">L = 8 m</text>
+<polygon points="60.0,185.0 60.0,149.0 200.0,149.0 200.0,185.0" fill="#E5E5E5" stroke="#1F2429" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="200.0,185.0 200.0,221.0 340.0,221.0 340.0,185.0" fill="#E5E5E5" stroke="#1F2429" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="40.0" y1="185.0" x2="360.0" y2="185.0" stroke="#1F2429" stroke-width="1.4"/>
+<text x="20.0" y="143.0" font-size="14" text-anchor="start" font-weight="bold">Lực cắt Q</text>
+<text x="130.0" y="171.0" font-size="18" text-anchor="middle">+</text>
+<text x="270.0" y="209.0" font-size="18" text-anchor="middle">−</text>
+<text x="54.0" y="161.0" font-size="14" text-anchor="end">V<tspan dy="3" font-size="10.5">A</tspan></text>
+<text x="346.0" y="217.0" font-size="14" text-anchor="start">V<tspan dy="3" font-size="10.5">C</tspan></text>
+<polygon points="60.0,280.0 200.0,350.0 340.0,280.0" fill="#E5E5E5" stroke="#1F2429" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="40.0" y1="280.0" x2="360.0" y2="280.0" stroke="#1F2429" stroke-width="1.4"/>
+<text x="20.0" y="258.0" font-size="14" text-anchor="start" font-weight="bold">Moment M</text>
+<text x="200.0" y="306.0" font-size="18" text-anchor="middle">+</text>
+<text x="200.0" y="370.0" font-size="14" text-anchor="middle">M<tspan dy="3" font-size="10.5">B</tspan><tspan dy="-3"> (căng thớ dưới)</tspan></text>
+<line x1="200.0" y1="272.0" x2="200.0" y2="350.0" stroke="#1F2429" stroke-width="0.8" stroke-dasharray="4 3"/>
+</svg>

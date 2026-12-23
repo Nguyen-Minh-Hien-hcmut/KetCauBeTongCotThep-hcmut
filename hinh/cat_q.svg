@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" font-family="Arial, Helvetica, sans-serif" fill="#1F2429">
+<polygon points="40.0,70.0 395.0,70.0 387.0,127.0 401.0,143.0 395.0,200.0 40.0,200.0" fill="#E5E5E5" stroke="#1F2429" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="46.0" y1="184.0" x2="391.0" y2="184.0" stroke="#1F2429" stroke-width="3"/>
+<line x1="74.0" y1="78.0" x2="74.0" y2="184.0" stroke="#1F2429" stroke-width="1.1"/>
+<line x1="108.0" y1="78.0" x2="108.0" y2="184.0" stroke="#1F2429" stroke-width="1.1"/>
+<line x1="142.0" y1="78.0" x2="142.0" y2="184.0" stroke="#1F2429" stroke-width="1.1"/>
+<line x1="176.0" y1="78.0" x2="176.0" y2="184.0" stroke="#1F2429" stroke-width="1.1"/>
+<line x1="210.0" y1="78.0" x2="210.0" y2="184.0" stroke="#1F2429" stroke-width="1.1"/>
+<line x1="244.0" y1="78.0" x2="244.0" y2="184.0" stroke="#1F2429" stroke-width="1.1"/>
+<line x1="278.0" y1="78.0" x2="278.0" y2="184.0" stroke="#1F2429" stroke-width="1.1"/>
+<line x1="312.0" y1="78.0" x2="312.0" y2="184.0" stroke="#1F2429" stroke-width="1.1"/>
+<line x1="346.0" y1="78.0" x2="346.0" y2="184.0" stroke="#1F2429" stroke-width="1.1"/>
+<line x1="380.0" y1="78.0" x2="380.0" y2="184.0" stroke="#1F2429" stroke-width="1.1"/>
+<polyline points="85.0,200.0 115.0,172.0 158.0,152.0 200.0,122.0 245.0,102.0" fill="none" stroke="#1F2429" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="52.0,200.0 40.0,218.0 64.0,218.0" fill="#fff" stroke="#1F2429" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="52.0" y1="262.0" x2="52.0" y2="220.0" stroke="#1F2429" stroke-width="2.6"/>
+<polygon points="52.0,220.0 55.6,229.0 48.4,229.0" fill="#1F2429"/>
+<text x="62.0" y="258.0" font-size="16" text-anchor="start" font-weight="bold">Q</text>
+<line x1="85.0" y1="224.0" x2="245.0" y2="224.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="81.5" y1="227.5" x2="88.5" y2="220.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="241.5" y1="227.5" x2="248.5" y2="220.5" stroke="#1F2429" stroke-width="1.4"/>
+<text x="165.0" y="219.0" font-size="14" text-anchor="middle">C</text>
+<line x1="85.0" y1="200.0" x2="85.0" y2="229.0" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="245.0" y1="102.0" x2="245.0" y2="229.0" stroke="#1F2429" stroke-width="0.6" stroke-dasharray="4 3"/>
+<line x1="312.0" y1="224.0" x2="346.0" y2="224.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="308.5" y1="227.5" x2="315.5" y2="220.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="312.0" y1="200.0" x2="312.0" y2="229.0" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="342.5" y1="227.5" x2="349.5" y2="220.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="346.0" y1="200.0" x2="346.0" y2="229.0" stroke="#1F2429" stroke-width="0.6"/>
+<text x="329.0" y="219.0" font-size="14" text-anchor="middle">s<tspan dy="3" font-size="10.5">w</tspan></text>
+<line x1="26.0" y1="70.0" x2="26.0" y2="184.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="22.5" y1="73.5" x2="29.5" y2="66.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="40.0" y1="70.0" x2="21.0" y2="70.0" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="22.5" y1="187.5" x2="29.5" y2="180.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="40.0" y1="184.0" x2="21.0" y2="184.0" stroke="#1F2429" stroke-width="0.6"/>
+<text x="21.0" y="127.0" font-size="14" text-anchor="middle" transform="rotate(-90 21.0 127.0)">h<tspan dy="3" font-size="10.5">0</tspan></text>
+<text x="304.0" y="63.0" font-size="15" text-anchor="start" font-weight="bold">Q<tspan dy="3" font-size="11.5">b</tspan></text>
+<line x1="302.0" y1="61.0" x2="250.0" y2="88.0" stroke="#1F2429" stroke-width="0.8"/>
+<polygon points="248.0,90.0 252.5,83.6 255.9,89.9" fill="#1F2429"/>
+<text x="255.0" y="168.0" font-size="15" text-anchor="start" font-weight="bold">Q<tspan dy="3" font-size="11.5">sw</tspan></text>
+<line x1="142.0" y1="166.0" x2="142.0" y2="132.0" stroke="#1F2429" stroke-width="2.4"/>
+<polygon points="142.0,132.0 145.6,140.0 138.4,140.0" fill="#1F2429"/>
+<line x1="176.0" y1="146.0" x2="176.0" y2="112.0" stroke="#1F2429" stroke-width="2.4"/>
+<polygon points="176.0,112.0 179.6,120.0 172.4,120.0" fill="#1F2429"/>
+<line x1="210.0" y1="119.0" x2="210.0" y2="85.0" stroke="#1F2429" stroke-width="2.4"/>
+<polygon points="210.0,85.0 213.6,93.0 206.4,93.0" fill="#1F2429"/>
+<line x1="253.0" y1="160.0" x2="214.0" y2="108.0" stroke="#1F2429" stroke-width="0.8"/>
+<text x="210.0" y="290.0" font-size="14" text-anchor="middle">q: tải phân bố đều; C: hình chiếu vết nứt</text>
+<line x1="52" y1="34" x2="391" y2="34" stroke="#1F2429" stroke-width="1.4"/>
+<text x="222" y="25" font-size="16" text-anchor="middle" font-weight="bold">q</text>
+<line x1="52" y1="34" x2="52" y2="62" stroke="#1F2429" stroke-width="1.4"/>
+<polygon points="52,69 48.6,60 55.4,60" fill="#1F2429"/>
+<line x1="100" y1="34" x2="100" y2="62" stroke="#1F2429" stroke-width="1.4"/>
+<polygon points="100,69 96.6,60 103.4,60" fill="#1F2429"/>
+<line x1="148" y1="34" x2="148" y2="62" stroke="#1F2429" stroke-width="1.4"/>
+<polygon points="148,69 144.6,60 151.4,60" fill="#1F2429"/>
+<line x1="196" y1="34" x2="196" y2="62" stroke="#1F2429" stroke-width="1.4"/>
+<polygon points="196,69 192.6,60 199.4,60" fill="#1F2429"/>
+<line x1="244" y1="34" x2="244" y2="62" stroke="#1F2429" stroke-width="1.4"/>
+<polygon points="244,69 240.6,60 247.4,60" fill="#1F2429"/>
+<line x1="292" y1="34" x2="292" y2="62" stroke="#1F2429" stroke-width="1.4"/>
+<polygon points="292,69 288.6,60 295.4,60" fill="#1F2429"/>
+<line x1="340" y1="34" x2="340" y2="62" stroke="#1F2429" stroke-width="1.4"/>
+<polygon points="340,69 336.6,60 343.4,60" fill="#1F2429"/>
+<line x1="388" y1="34" x2="388" y2="62" stroke="#1F2429" stroke-width="1.4"/>
+<polygon points="388,69 384.6,60 391.4,60" fill="#1F2429"/>
+</svg>

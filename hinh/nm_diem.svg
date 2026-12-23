@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" font-family="Arial, Helvetica, sans-serif" fill="#1F2429">
+<path d="M70 278V12M50 225H400" stroke="#1F2429" stroke-width="1.3" fill="none"/><path d="M70 8l4 10h-8zM404 225l-10 4v-8z"/>
+<text x="4" y="16" font-size="14">N (kN)</text><text x="410" y="230" font-size="14">M (kNm)</text>
+<polyline points="70.0,37.2 257.9,101.9 345.1,157.1 292.5,196.0 198.4,225.0 70.0,267.2" fill="#E5E5E5" fill-opacity=".55" stroke="#1F2429" stroke-width="2.2"/>
+<path d="M66 187.5h8" stroke="#1F2429"/><text x="62" y="192.5" font-size="13" text-anchor="end">500</text>
+<path d="M66 150.0h8" stroke="#1F2429"/><text x="62" y="155.0" font-size="13" text-anchor="end">1000</text>
+<path d="M66 112.5h8" stroke="#1F2429"/><text x="62" y="117.5" font-size="13" text-anchor="end">1500</text>
+<path d="M66 75.0h8" stroke="#1F2429"/><text x="62" y="80.0" font-size="13" text-anchor="end">2000</text>
+<path d="M66 37.5h8" stroke="#1F2429"/><text x="62" y="42.5" font-size="13" text-anchor="end">2500</text>
+<path d="M137.5 221v8" stroke="#1F2429"/><text x="137.5" y="243" font-size="13" text-anchor="middle">50</text>
+<path d="M205.0 221v8" stroke="#1F2429"/>
+<path d="M272.5 221v8" stroke="#1F2429"/><text x="272.5" y="243" font-size="13" text-anchor="middle">150</text>
+<path d="M340.0 221v8" stroke="#1F2429"/><text x="340.0" y="243" font-size="13" text-anchor="middle">200</text>
+<circle cx="70.0" cy="37.2" r="4"/><text x="78.0" y="31.2" font-size="14"><tspan font-weight="700">0: x = h</tspan> (0; 2504)</text>
+<circle cx="257.9" cy="101.9" r="4"/><text x="267.9" y="101.9" font-size="14"><tspan font-weight="700">1: x = 0,8h₀</tspan> (139,2; 1641)</text>
+<circle cx="345.1" cy="157.1" r="4"/><text x="355.1" y="162.1" font-size="14"><tspan font-weight="700">2: x = ξR·h₀</tspan> (203,8; 905,9)</text>
+<circle cx="292.5" cy="196.0" r="4"/><text x="304.5" y="206.0" font-size="14"><tspan font-weight="700">3: x = x'R</tspan> (164,8; 386,5)</text>
+<circle cx="198.4" cy="225.0" r="4"/><text x="216.4" y="261.0" font-size="14"><tspan font-weight="700">4: uốn thuần</tspan> (95,1; 0)</text>
+<circle cx="70.0" cy="267.2" r="4"/><text x="78.0" y="286.2" font-size="14"><tspan font-weight="700">6: kéo đúng tâm</tspan> (0; −563)</text>
+<path d="M114.95 55.0l10 10m0 -10l-10 10" stroke="#B42318" stroke-width="2.6"/><path d="M119.95 68.0L112 128" stroke="#1F2429" stroke-dasharray="3 3"/><text x="82" y="142" font-size="13" font-weight="700">(37,0; 2200)</text><text x="82" y="158" font-size="13">nằm trong: ĐẠT</text></svg>

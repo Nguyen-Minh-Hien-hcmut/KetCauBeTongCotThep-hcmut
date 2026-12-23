@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" font-family="Arial, Helvetica, sans-serif" fill="#1F2429">
+<rect x="80.0" y="75.0" width="240.0" height="150.0" fill="#E5E5E5" stroke="#1F2429" stroke-width="1.8"/>
+<rect x="95.0" y="90.0" width="210.0" height="120.0" rx="6" fill="none" stroke="#1F2429" stroke-width="0.9"/>
+<circle cx="110.0" cy="102.0" r="7" fill="#1F2429"/>
+<circle cx="290.0" cy="102.0" r="6.2" fill="#fff" stroke="#1F2429" stroke-width="2.2"/>
+<circle cx="110.0" cy="150.0" r="7" fill="#1F2429"/>
+<circle cx="290.0" cy="150.0" r="6.2" fill="#fff" stroke="#1F2429" stroke-width="2.2"/>
+<circle cx="110.0" cy="198.0" r="7" fill="#1F2429"/>
+<circle cx="290.0" cy="198.0" r="6.2" fill="#fff" stroke="#1F2429" stroke-width="2.2"/>
+<line x1="200.0" y1="67.0" x2="200.0" y2="233.0" stroke="#1F2429" stroke-width="1" stroke-dasharray="9 3 2 3"/>
+<line x1="125.0" y1="150.0" x2="275.0" y2="150.0" stroke="#1F2429" stroke-width="1" stroke-dasharray="9 3 2 3"/>
+<circle cx="200.0" cy="150.0" r="3" fill="#1F2429"/>
+<circle cx="252.0" cy="150.0" r="8" fill="#fff" stroke="#1F2429" stroke-width="1.8"/>
+<line x1="246.5" y1="144.5" x2="257.5" y2="155.5" stroke="#1F2429" stroke-width="1.6"/>
+<line x1="246.5" y1="155.5" x2="257.5" y2="144.5" stroke="#1F2429" stroke-width="1.6"/>
+<text x="252.0" y="136.0" font-size="16" text-anchor="middle" font-weight="bold">N</text>
+<text x="192.0" y="142.0" font-size="14" text-anchor="end">tâm</text>
+<line x1="252.0" y1="159.0" x2="252.0" y2="184.0" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="200.0" y1="180.0" x2="252.0" y2="180.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="196.5" y1="183.5" x2="203.5" y2="176.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="248.5" y1="183.5" x2="255.5" y2="176.5" stroke="#1F2429" stroke-width="1.4"/>
+<text x="226.0" y="175.0" font-size="14" text-anchor="middle">e<tspan dy="3" font-size="10.5">0</tspan></text>
+<text x="110.0" y="67.0" font-size="15" text-anchor="middle">A<tspan dy="3" font-size="11.5">s</tspan></text>
+<text x="290.0" y="67.0" font-size="15" text-anchor="middle">A'<tspan dy="3" font-size="11.5">s</tspan></text>
+<line x1="50.0" y1="75.0" x2="50.0" y2="225.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="46.5" y1="78.5" x2="53.5" y2="71.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="80.0" y1="75.0" x2="45.0" y2="75.0" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="46.5" y1="228.5" x2="53.5" y2="221.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="80.0" y1="225.0" x2="45.0" y2="225.0" stroke="#1F2429" stroke-width="0.6"/>
+<text x="45.0" y="150.0" font-size="14" text-anchor="middle" transform="rotate(-90 45.0 150.0)">b</text>
+<line x1="110.0" y1="40.0" x2="320.0" y2="40.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="106.5" y1="43.5" x2="113.5" y2="36.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="316.5" y1="43.5" x2="323.5" y2="36.5" stroke="#1F2429" stroke-width="1.4"/>
+<text x="215.0" y="35.0" font-size="14" text-anchor="middle">h<tspan dy="3" font-size="10.5">0</tspan></text>
+<line x1="110.0" y1="45.0" x2="110.0" y2="53.0" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="320.0" y1="35.0" x2="320.0" y2="75.0" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="110.0" y1="35.0" x2="110.0" y2="45.0" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="80.0" y1="253.0" x2="110.0" y2="253.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="76.5" y1="256.5" x2="83.5" y2="249.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="80.0" y1="225.0" x2="80.0" y2="258.0" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="106.5" y1="256.5" x2="113.5" y2="249.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="110.0" y1="225.0" x2="110.0" y2="258.0" stroke="#1F2429" stroke-width="0.6"/>
+<text x="95.0" y="248.0" font-size="14" text-anchor="middle">a</text>
+<line x1="290.0" y1="253.0" x2="320.0" y2="253.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="286.5" y1="256.5" x2="293.5" y2="249.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="290.0" y1="225.0" x2="290.0" y2="258.0" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="316.5" y1="256.5" x2="323.5" y2="249.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="320.0" y1="225.0" x2="320.0" y2="258.0" stroke="#1F2429" stroke-width="0.6"/>
+<text x="305.0" y="248.0" font-size="14" text-anchor="middle">a'</text>
+<line x1="80.0" y1="283.0" x2="320.0" y2="283.0" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="76.5" y1="286.5" x2="83.5" y2="279.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="80.0" y1="257.0" x2="80.0" y2="288.0" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="316.5" y1="286.5" x2="323.5" y2="279.5" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="320.0" y1="257.0" x2="320.0" y2="288.0" stroke="#1F2429" stroke-width="0.6"/>
+<text x="200.0" y="278.0" font-size="14" text-anchor="middle">h</text>
+<text x="200.0" y="320.0" font-size="14" text-anchor="middle" font-weight="bold">h là cạnh nằm trong mặt phẳng uốn</text>
+</svg>

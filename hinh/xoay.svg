@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 330" font-family="Arial, Helvetica, sans-serif" fill="#1F2429">
+<rect x="32.5" y="87.5" width="165.0" height="105.0" fill="#E5E5E5" stroke="#1F2429" stroke-width="1.8"/>
+<rect x="40.5" y="95.5" width="149.0" height="89.0" rx="5" fill="none" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="115.0" y1="200.5" x2="115.0" y2="71.5" stroke="#1F2429" stroke-width="1.0" stroke-dasharray="9 3 2 3"/>
+<polygon points="115.0,63.5 118.6,72.5 111.4,72.5" fill="#1F2429"/>
+<line x1="24.5" y1="140.0" x2="213.5" y2="140.0" stroke="#1F2429" stroke-width="1.0" stroke-dasharray="9 3 2 3"/>
+<polygon points="221.5,140.0 212.5,143.6 212.5,136.4" fill="#1F2429"/>
+<text x="124.0" y="71.5" font-size="14" text-anchor="start">x</text>
+<text x="223.5" y="134.0" font-size="14" text-anchor="middle">y</text>
+<circle cx="51.5" cy="106.5" r="5.5" fill="#1F2429"/>
+<circle cx="178.5" cy="106.5" r="5.5" fill="#1F2429"/>
+<circle cx="51.5" cy="140.0" r="5.5" fill="#1F2429"/>
+<circle cx="178.5" cy="140.0" r="5.5" fill="#1F2429"/>
+<circle cx="51.5" cy="173.5" r="5.5" fill="#1F2429"/>
+<circle cx="178.5" cy="173.5" r="5.5" fill="#1F2429"/>
+<path d="M 128 76.5 A 13 5 0 1 1 106 75.5" fill="none" stroke="#1F2429" stroke-width="1.5"/>
+<polygon points="110.0,73.5 104.3,78.6 102.4,72.9" fill="#1F2429"/>
+<text x="96.0" y="79.5" font-size="14" text-anchor="end">M<tspan dy="3" font-size="10.5">x</tspan></text>
+<line x1="32.5" y1="210.5" x2="197.5" y2="210.5" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="29.0" y1="214.0" x2="36.0" y2="207.0" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="32.5" y1="192.5" x2="32.5" y2="215.5" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="194.0" y1="214.0" x2="201.0" y2="207.0" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="197.5" y1="192.5" x2="197.5" y2="215.5" stroke="#1F2429" stroke-width="0.6"/>
+<text x="115.0" y="225.5" font-size="14" text-anchor="middle">550</text>
+<line x1="18.5" y1="87.5" x2="18.5" y2="192.5" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="15.0" y1="91.0" x2="22.0" y2="84.0" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="32.5" y1="87.5" x2="13.5" y2="87.5" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="15.0" y1="196.0" x2="22.0" y2="189.0" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="32.5" y1="192.5" x2="13.5" y2="192.5" stroke="#1F2429" stroke-width="0.6"/>
+<text x="13.5" y="140.0" font-size="14" text-anchor="middle" transform="rotate(-90 13.5 140.0)">350</text>
+<rect x="292.5" y="57.5" width="105.0" height="165.0" fill="#E5E5E5" stroke="#1F2429" stroke-width="1.8"/>
+<rect x="300.5" y="65.5" width="89.0" height="149.0" rx="5" fill="none" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="345.0" y1="230.5" x2="345.0" y2="41.5" stroke="#1F2429" stroke-width="1.0" stroke-dasharray="9 3 2 3"/>
+<polygon points="345.0,33.5 348.6,42.5 341.4,42.5" fill="#1F2429"/>
+<line x1="284.5" y1="140.0" x2="413.5" y2="140.0" stroke="#1F2429" stroke-width="1.0" stroke-dasharray="9 3 2 3"/>
+<polygon points="421.5,140.0 412.5,143.6 412.5,136.4" fill="#1F2429"/>
+<text x="354.0" y="41.5" font-size="14" text-anchor="start">x</text>
+<text x="423.5" y="134.0" font-size="14" text-anchor="middle">y</text>
+<circle cx="311.5" cy="76.5" r="5.5" fill="#1F2429"/>
+<circle cx="378.5" cy="76.5" r="5.5" fill="#1F2429"/>
+<circle cx="311.5" cy="140.0" r="5.5" fill="#1F2429"/>
+<circle cx="378.5" cy="140.0" r="5.5" fill="#1F2429"/>
+<circle cx="311.5" cy="203.5" r="5.5" fill="#1F2429"/>
+<circle cx="378.5" cy="203.5" r="5.5" fill="#1F2429"/>
+<path d="M 358 46.5 A 13 5 0 1 1 336 45.5" fill="none" stroke="#1F2429" stroke-width="1.5"/>
+<polygon points="340.0,43.5 334.3,48.6 332.4,42.9" fill="#1F2429"/>
+<text x="326.0" y="49.5" font-size="14" text-anchor="end">M<tspan dy="3" font-size="10.5">x</tspan></text>
+<line x1="292.5" y1="240.5" x2="397.5" y2="240.5" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="289.0" y1="244.0" x2="296.0" y2="237.0" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="292.5" y1="222.5" x2="292.5" y2="245.5" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="394.0" y1="244.0" x2="401.0" y2="237.0" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="397.5" y1="222.5" x2="397.5" y2="245.5" stroke="#1F2429" stroke-width="0.6"/>
+<text x="345.0" y="255.5" font-size="14" text-anchor="middle">350</text>
+<line x1="278.5" y1="57.5" x2="278.5" y2="222.5" stroke="#1F2429" stroke-width="0.9"/>
+<line x1="275.0" y1="61.0" x2="282.0" y2="54.0" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="292.5" y1="57.5" x2="273.5" y2="57.5" stroke="#1F2429" stroke-width="0.6"/>
+<line x1="275.0" y1="226.0" x2="282.0" y2="219.0" stroke="#1F2429" stroke-width="1.4"/>
+<line x1="292.5" y1="222.5" x2="273.5" y2="222.5" stroke="#1F2429" stroke-width="0.6"/>
+<text x="273.5" y="140.0" font-size="14" text-anchor="middle" transform="rotate(-90 273.5 140.0)">550</text>
+<text x="115.0" y="276.0" font-size="14" text-anchor="middle" font-weight="bold">Nên chọn:</text>
+<text x="115.0" y="294.0" font-size="14" text-anchor="middle" font-weight="bold">h = 550 theo phương y</text>
+<text x="345.0" y="276.0" font-size="14" text-anchor="middle" font-weight="bold">Không nên:</text>
+<text x="345.0" y="294.0" font-size="14" text-anchor="middle" font-weight="bold">h = 350 theo phương y</text>
+<text x="230.0" y="320.0" font-size="14" text-anchor="middle">M<tspan dy="3" font-size="10.5">x</tspan><tspan dy="-3"> quay quanh trục x; mỗi mép trái, phải 3Ø22</tspan></text>
+</svg>
