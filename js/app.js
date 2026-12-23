@@ -23,7 +23,7 @@ const luu = () => { KH = null; try { localStorage.setItem(KHOA, JSON.stringify(S
 /* ---- chữ và công thức ---- */
 const so = (x, n = 2) => (Math.abs(x) >= 1000 ? x.toFixed(0) : Math.abs(x) >= 100 ? x.toFixed(1) : x.toFixed(n)).replace('.', ',');
 function M(t) {
-  return String(t).replace(/\$\$([^$]+)\$\$|\$([^$]+)\$/g, (_, a, b) => {
+  return (window.TU_SACH ? window.TU_SACH.noi(String(t)) : String(t)).replace(/\$\$([^$]+)\$\$|\$([^$]+)\$/g, (_, a, b) => {
     const tex = (a || b).replace(/(\d),(?=\d)/g, '$1{,}');
     const manh = a ? tex.split(/\\qquad|\\quad/).map(x => x.trim()).filter(Boolean) : [];
     if (manh.length > 1 && !/\\begin/.test(tex)) try { return `<div class="ctg">${manh.map(x => window.katex.renderToString(x, { displayMode: true, throwOnError: true, strict: false })).join('')}</div>`; } catch (e) {}
@@ -283,7 +283,7 @@ function theBuoc(b) { // cùng bảng "đề hỏi", cùng số bước với tr
   const d = b.d; return `<section class="the nh-${d.nhom}" id="cac-buoc"><div class="dong" style="justify-content:space-between"><h3>Các bước giải, đúng như trang ${d.trs.filter(n => TRANG[n - 1].loai === 'cach').join(' và ')}</h3><button type="button" class="nut nho" id="che-buoc" aria-pressed="${cheB}">${cheB ? 'Hiện hết các bước' : 'Che đi, tự nhớ từng bước'}</button></div>
   <table class="dg" style="margin-top:10px"><tr><th>Đề hỏi</th><th>Làm bước</th></tr>${(d.duong || []).map(([x, y]) => `<tr><td>${M(x)}</td><td><b>${M(y)}</b></td></tr>`).join('')}</table>
   <p style="margin:10px 0"><b>Nhặt từ đề:</b> ${M(d.nhat)}</p><p class="nho-chu mo">Làm xong bước nào, chạm vào số của bước đó.</p>
-  <div class="cacb ${cheB ? 'che' : ''}">${window.DL.cachHtml(d, M)}</div>${d.ket ? `<div class="chep" style="margin-top:10px"><b>Câu để chép vào bài</b><ul>${d.ket.map(x => `<li>${M(x)}</li>`).join('')}</ul></div>` : ''}</section>
+  <div class="cacb ${cheB ? 'che' : ''}">${window.DL.cachHtml(d, M)}</div>${d.ket ? `<div class="chep" style="margin-top:10px"><b>Câu để chép vào bài</b><ul>${d.ket.map(x => `<li>${M(x)}</li>`).join('')}</ul></div>` : ''}${d.nguonB ? `<p class="nho-chu mo" style="margin-top:10px">Nguồn, bấm để mở slide: ${M(d.nguonB)}</p>` : ''}</section>
   ${d.id === 'nm' ? '<section class="the keo"><h3>Kéo thử điểm nội lực</h3><p class="mo">Biểu đồ của bài mẫu 2A. Kéo chấm tròn, xem nó nằm giữa hai điểm nào và lúc nào thì hỏng.</p><div id="keo-nm"></div></section>' : ''}`;
 }
 function capBuoc() { // nút số bấm được bằng bàn phím; bước đang làm được tô nền
@@ -358,23 +358,26 @@ function loiMay() { // chỉ ra ô nào còn trống hoặc gõ chữ
 }
 
 /* ---- tài liệu ---- */
-function veTaiLieu() {
-  khung.innerHTML = `<section><h2>In &amp; tài liệu</h2><p class="mo" style="margin-top:8px">In hai mặt, lật cạnh dài, tỉ lệ 100%, ưu tiên in màu. Đóng gáy trái để hai trang của một dạng nằm cạnh nhau khi mở ra.</p></section>
+window.TU_SACH.dat(goc, window.LE ? REPO : '');
+function veTaiLieu(duoi) {
+  if (duoi && !window.LE && window.TU_SACH.laSach(duoi)) return window.TU_SACH.doc(khung, duoi);
+  khung.innerHTML = `${window.TU_SACH.ke()}<section><h2>File để in</h2><p class="mo" style="margin-top:8px">In hai mặt, lật cạnh dài, tỉ lệ 100%, ưu tiên in màu. Đóng gáy trái để hai trang của một dạng nằm cạnh nhau khi mở ra.</p></section>
   <div class="tl">${IN.map(([f, t, m]) => `<div class="the"><h3>${t}</h3><p>${m}</p>${LE ? `<p class="mo">Mở file <b>${f}</b> gửi kèm.</p>` : `<a class="nut chinh" href="${goc}in/${f}" target="_blank" rel="noopener">Mở PDF để in</a>`}</div>`).join('')}</div>
   ${GOC.length ? `<section class="the"><h2>Tài liệu gốc</h2><div class="tl" style="margin-top:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">${GOC.map(([n, ds]) => `<div><h3>${n}</h3><ul class="ds">${ds.map(([f, t]) => `<li>${LE ? t : `<a href="${goc}docs/${encodeURIComponent(f)}" target="_blank" rel="noopener">${t}</a>`}</li>`).join('')}</ul></div>`).join('')}</div></section>` : ''}
   <section class="the"><h2>Nên biết trước khi tin số liệu</h2><ul class="gach" style="margin-top:12px">${CH.luuY.map(x => `<li>${M(x)}</li>`).join('')}</ul>
   <div class="dong" style="margin-top:16px"><button type="button" class="nut nho" id="xoa">Xóa tiến độ, học lại từ đầu</button></div></section>`;
+  window.TU_SACH.sauKe();
 }
 
 /* ---- điều hướng ---- */
 const HINH = { 'lo-trinh': '<path d="M5 4v16M5 5h11l-2 3.5 2 3.5H5"/>', hoc: '<path d="M3 5.5c3-1.5 6-1.5 9 .5 3-2 6-2 9-.5V19c-3-1.500-6-1.500-9 .5-3-2-6-2-9-.5zM12 6v13.500"/>', the: '<rect x="4" y="7" width="13" height="13" rx="1.500"/><path d="M8 7V4h12v12h-3"/>', thi: '<circle cx="12" cy="13.500" r="7.500"/><path d="M12 9.500v4l2.500 2M9.500 3h5"/>', 'tra-cuu': '<circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500 21 21"/>', 'tai-lieu': '<path d="M7 9V3h10v6M7 17H4V9h16v8h-3M7 14h10v7H7z"/>' };
-const MUC = [['lo-trinh', 'Lộ trình'], ['hoc', 'Học'], ['the', 'Thẻ ôn'], ['thi', 'Thi thử'], ['tra-cuu', 'Tra cứu'], ['tai-lieu', 'In & tài liệu']];
+const MUC = [['lo-trinh', 'Lộ trình'], ['hoc', 'Học'], ['the', 'Thẻ ôn'], ['thi', 'Thi thử'], ['tra-cuu', 'Tra cứu'], ['tai-lieu', 'Tủ sách & in']];
 function ve(giu) {
   const hop = $('#phong'); if (hop.open) hop.close();
-  clearInterval(dh); window.BK_DANG = null; const h = decodeURIComponent(location.hash.slice(1)) || 'lo-trinh', m = MUC.find(([k]) => h === k || h.startsWith(k + '-')) || MUC[0], duoi = h.slice(m[0].length + 1);
-  KH = null; const nav = MUC.map(([k, n]) => `<a href="#${k}" class="${k === m[0] ? 'dang' : ''}" ${k === m[0] ? 'aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${HINH[k]}</svg><span>${n}</span></a>`).join(''); $('.muc').innerHTML = nav; $('.mucdd').innerHTML = nav.replace('In &amp; tài liệu', 'Tài liệu').replace('In & tài liệu', 'Tài liệu');
+  clearInterval(dh); window.TU_SACH.dong(); window.BK_DANG = null; const h = decodeURIComponent(location.hash.slice(1)) || 'lo-trinh', m = MUC.find(([k]) => h === k || h.startsWith(k + '-')) || MUC[0], duoi = h.slice(m[0].length + 1);
+  KH = null; const nav = MUC.map(([k, n]) => `<a href="#${k}" class="${k === m[0] ? 'dang' : ''}" ${k === m[0] ? 'aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${HINH[k]}</svg><span>${n}</span></a>`).join(''); $('.muc').innerHTML = nav; $('.mucdd').innerHTML = nav.replace('Tủ sách & in', 'Tủ sách');
   const y = scrollY;
-  ({ 'lo-trinh': veLoTrinh, hoc: () => veHoc(duoi || (buocKe() && !buocKe().thi ? buocKe().id : (BUOC.find(b => b.dang.length) || BUOC[0]).id)), thi: () => veThi(duoi), 'tra-cuu': () => veTra(duoi), 'tai-lieu': veTaiLieu, the: veThe })[m[0]](); khoaMob();
+  ({ 'lo-trinh': veLoTrinh, hoc: () => veHoc(duoi || (buocKe() && !buocKe().thi ? buocKe().id : (BUOC.find(b => b.dang.length) || BUOC[0]).id)), thi: () => veThi(duoi), 'tra-cuu': () => veTra(duoi), 'tai-lieu': () => veTaiLieu(duoi), the: veThe })[m[0]](); khoaMob();
   scrollTo(0, giu ? y : 0);
 }
 const MAU = [['', 'Bê tông thô', '#CCC8C1', '#F5BC0B'], ['gi', 'Thép gỉ', '#D3BFAE', '#F2A33A'], ['banve', 'Bản vẽ', '#DCE7EE', '#123A54']], CO = [['0', 'Vừa'], ['1', 'Lớn'], ['2', 'Rất lớn']];
