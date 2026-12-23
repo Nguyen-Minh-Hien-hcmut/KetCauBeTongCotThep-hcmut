@@ -38,6 +38,7 @@ async function veTim() {
   if (!window.CHU_SACH) o.innerHTML = '<p class="mo">Đang mở mục tìm…</p>'; try { await napChu(); } catch (e) { o.innerHTML = '<p class="mo">Không tải được mục tìm. Kiểm tra mạng rồi thử lại.</p>'; return; }
   if (kd(tim).trim() !== k) return; const tu = k.split(/\s+/), r = [];
   for (const id of DS) (window.CHU_SACH[id] || []).forEach((c, i) => { const x = kd(c); if (!tu.every(w => x.includes(w))) return; const v = x.indexOf(k), j = v < 0 ? x.indexOf(tu[0]) : v; r.push({ d: v < 0 ? 0 : 1, id, i: i + 1, c: c.length === x.length ? c.slice(Math.max(0, j - 40), j + 80) : '' }); });
+  if (r.some(x => x.d)) r.splice(0, r.length, ...r.filter(x => x.d)); // có trang chứa đúng cụm thì chỉ hiện các trang đó
   r.sort((a, b) => b.d - a.d); o.innerHTML = r.length ? `<p class="mo">${r.length} trang có chữ này${r.length > 24 ? ', hiện 24 trang đầu' : ''}.</p><ul class="kq">${r.slice(0, 24).map(x => `<li>${A(x.id, x.i, `<b>${html(SACH[x.id].ten)}, trang ${x.i}</b>`)}${x.c ? `<span class="mo">… ${html(x.c)} …</span>` : ''}</li>`).join('')}</ul>` : '<p class="mo">Không thấy. Thử từ ngắn hơn, ví dụ “uốn dọc”. Chữ nằm trong hình hoặc công thức thì không tìm được.</p>';
 }
 const oTim = () => `<div class="tim"><input id="tim-sach" type="search" placeholder="Tìm trong slide: uốn dọc, cốt đai, neo…" aria-label="Tìm chữ trong tủ sách" value="${html(tim)}"></div><div id="kq-sach" aria-live="polite"></div>`;
@@ -51,13 +52,13 @@ const ke = () => `<section class="the tu-sach" id="tu-sach"><h2>Tủ sách</h2><
 function doc(khung, id, n) {
   const b = SACH[id], v = DS.indexOf(id), ke1 = d => SACH[DS[v + d]]; n = Math.min(b.n, Math.max(1, n || 1));
   khung.innerHTML = `<section class="doc-sach"><div class="thanh-doc"><a class="nut nho" href="#tai-lieu">← Tủ sách</a><b class="ten-sach">${b.ten}</b>
-    <span class="so-trang"><button type="button" class="nut nho" data-lui aria-label="Trang trước">‹</button><label>Trang <input id="toi-trang" inputmode="numeric" value="${n}" aria-label="Số trang"> / ${b.n}</label><button type="button" class="nut nho" data-toi aria-label="Trang sau">›</button></span>
+    <span class="so-trang"><button type="button" class="nut nho" data-lui aria-label="Trang trước">‹</button><label><i class="chu-tr">Trang </i><input id="toi-trang" inputmode="numeric" value="${n}" aria-label="Số trang"> / ${b.n}</label><button type="button" class="nut nho" data-toi aria-label="Trang sau">›</button></span>
     <span class="phong-chu"><button type="button" class="nut nho" data-co-sach="-20" aria-label="Thu nhỏ">−</button><button type="button" class="nut nho" data-co-sach="20" aria-label="Phóng to">+</button></span></div>
     <p class="mo nho-chu">${nguon(id)}. Dùng để học, bản quyền thuộc tác giả.</p>${oTim()}
     <div class="cac-trang" style="--co-sach:${co}%;--ti:${co / 100}">${Array.from({ length: b.n }, (_, i) => { const c = window.CO_SACH && window.CO_SACH[id] && window.CO_SACH[id][i] || [1080, id === 'bangthep' ? 830 : 1500]; return `<figure id="tr-${i + 1}" data-n="${i + 1}"><img src="${goc}docs/${id}/${i + 1}.webp" width="${c[0]}" height="${c[1]}" loading="lazy" decoding="async" alt="${b.ten}, trang ${i + 1}"><figcaption>trang ${i + 1}</figcaption></figure>`; }).join('')}</div>
     <div class="dong" style="justify-content:space-between">${ke1(-1) ? A(ke1(-1).id, 0, '← ' + ke1(-1).ten, 'nut') : '<i></i>'}${ke1(1) ? A(ke1(1).id, 0, ke1(1).ten + ' →', 'nut') : ''}</div></section>`;
   let gio = 0; if (quanSat) quanSat.disconnect(); const o = khung.querySelector('#toi-trang');
-  const di = (k, muot) => { k = Math.min(b.n, Math.max(1, k | 0)); const f = khung.querySelector('#tr-' + k); gio = Date.now() + (muot ? 700 : 300); o.value = k; f.scrollIntoView({ block: 'start', behavior: muot ? 'smooth' : 'auto' }); history.replaceState(null, '', `#tai-lieu-${id}-${k}`); };
+  const di = (k, muot) => { k = Math.min(b.n, Math.max(1, k | 0)); const f = khung.querySelector('#tr-' + k); if (!f) return; gio = Date.now() + (muot ? 700 : 300); o.value = k; f.scrollIntoView({ block: 'start', behavior: muot ? 'smooth' : 'auto' }); history.replaceState(null, '', `#tai-lieu-${id}-${k}`); };
   quanSat = new IntersectionObserver(es => { if (Date.now() < gio) return; const e = es.find(x => x.isIntersecting); if (e && document.activeElement !== o) { o.value = e.target.dataset.n; history.replaceState(null, '', `#tai-lieu-${id}-${o.value}`); } }, { rootMargin: '-35% 0px -60% 0px' });
   khung.querySelectorAll('figure').forEach(f => quanSat.observe(f)); khung.diTrang = d => di(+o.value + d, true); o.onchange = () => di(+o.value || 1); o.onfocus = () => o.select();
   requestAnimationFrame(() => di(n));
