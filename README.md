@@ -14,4 +14,6 @@ In hai mặt, lật cạnh dài, tỉ lệ 100%, ưu tiên in màu.
 
 Bộ tài liệu được soạn bởi **Nguyễn Minh Hiển - Claude**, chia sẻ miễn phí. Đây là tài liệu do sinh viên tự biên soạn nên có thể còn sai sót; hãy tự kiểm chứng hoặc hỏi ý kiến thầy cô, chuyên gia. Lời giải hai đề cũ là tự tính, không phải đáp án chính thức.
 
+Một số bài tập và ví dụ trích từ tài liệu bài tập của CEAC - Học thuật Xây dựng Bách khoa, có ghi chương và trang ở từng bài.
+
 Slide, bảng tra, đề cương và đề thi trong thư mục `docs/` thuộc về tác giả gốc (ThS. Trần Tiến Đắc, Khoa Kỹ thuật Xây dựng, Trường ĐH Bách khoa TP.HCM), đăng lại để sinh viên tiện học. Tác giả muốn gỡ thì mở một issue. Sách của Võ Bá Tầm và tài liệu CEAC không được đăng ở đây.
