@@ -270,7 +270,7 @@ function veHoi(id, q, i, kieu) { // kieu: 'hoc' | 'thi' | 'cham'
 }
 function veBai(id, kieu = 'hoc') {
   const b = BAI[id], t = S.tl[id] || {};
-  return `<article class="bai nh-${(DANG.find(x => x.id === b.dang[0]) || {}).nhom || 'nen'}" id="bai-${id}"><header><h3>${b.ten}</h3><span class="mo nho-chu">${kieu === 'hoc' && b.mau ? `<b class="nhan">Làm lại Mẫu ${b.mau}</b> ` : kieu === 'hoc' && b.moi ? '<b class="nhan moi">Số mới</b> ' : ''}${b.moi ? 'không có lời giải trong tập' : b.nguon}${b.diem ? `, ${so(b.diem, 1).replace(',0', '')} điểm` : ''}, mức phòng thi ${b.phut} phút</span></header>
+  return `<article class="bai nh-${(DANG.find(x => x.id === b.dang[0]) || {}).nhom || 'nen'}" id="bai-${id}"><header><h3>${b.ten}</h3><span class="mo nho-chu">${kieu === 'hoc' && b.mau ? `<b class="nhan">Làm lại Mẫu ${b.mau}</b> ` : kieu === 'hoc' && b.moi ? '<b class="nhan moi">Số mới</b> ' : ''}${window.TU_SACH.noi(b.nguon)}${b.diem ? `, ${so(b.diem, 1).replace(',0', '')} điểm` : ''}, mức phòng thi ${b.phut} phút</span></header>
   <p>${M(b.de)}</p>${hinh(b.hinh)}${b.hoi.map((q, i) => veHoi(id, q, i, kieu)).join('')}
   ${kieu === 'thi' ? '' : t.xem || kieu === 'cham' ? `<div class="giai">${M(b.giai)}</div>` : ''}
   ${kieu === 'hoc' ? `<div class="dong"><button type="button" class="nut nho" data-xem="${id}">${t.xem ? 'Ẩn lời giải' : 'Xem lời giải'}</button>${S.tl[id] ? `<button type="button" class="nut nho" data-lai="${id}">Làm lại từ đầu</button>` : ''}</div>` : ''}</article>`;

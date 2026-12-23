@@ -1,14 +1,15 @@
 /* Tủ sách: đọc slide, đề cương, đề cũ ngay trong web. Ảnh từng trang nằm ở docs/<mã>/<số trang>.webp, dựng bằng máy từ PDF gốc.
-   Sách bản quyền (Võ Bá Tầm, CEAC) KHÔNG nằm trên web: người đọc tự mở file trên máy mình, trình duyệt cất giúp, không gửi đi đâu. */
+   Sách Võ Bá Tầm có bản quyền, KHÔNG nằm trên web: người đọc tự mở file trên máy mình, trình duyệt cất giúp, không gửi đi đâu. */
 (function () {
 'use strict';
 const SLIDE = 'Slide môn CI2139, ThS. Trần Tiến Đắc';
 const BO = [
   ['Slide bài giảng', [['c1', 'C1. Giới thiệu môn học', 16], ['c2', 'C2. Tính năng cơ lý của vật liệu', 46], ['c3', 'C3. Yêu cầu và phương pháp thiết kế', 37], ['c4', 'C4. Cấu kiện chịu uốn', 80], ['c5', 'C5. Chịu cắt và xoắn', 58], ['c6', 'C6. Cấu kiện chịu nén', 37], ['c7', 'C7. Cấu kiện chịu kéo', 14], ['c8', 'C8. Nứt và võng', 61]]],
+  ['Bài tập CEAC, có lời giải', [['ceac1', 'CEAC chương 1', 13], ['ceac2', 'CEAC chương 2', 27], ['ceac3', 'CEAC chương 3', 69], ['ceac4', 'CEAC chương 4. Chịu uốn', 71], ['ceac5', 'CEAC chương 5. Cắt và xoắn', 44], ['ceac6', 'CEAC chương 6. Chịu nén', 52], ['ceac7', 'CEAC chương 7. Chịu kéo', 27], ['ceac8', 'CEAC chương 8. Nứt và võng', 30]]],
   ['Đề thi và bảng tra', [['de1225', 'Đề cuối kỳ 22/12/2025', 1], ['de0525', 'Đề cuối kỳ 23/5/2025', 1], ['bangthep', 'Bảng tra tiết diện cốt thép', 3], ['dcmh', 'Đề cương môn học CI2139', 7]]]
 ];
 const SACH = Object.fromEntries(BO.flatMap(x => x[1]).map(([id, ten, n]) => [id, { id, ten, n }])), DS = Object.keys(SACH);
-const nguon = id => /^c\d$/.test(id) ? SLIDE : id === 'bangthep' ? 'Người soạn: ThS. Trần Tiến Đắc' : id === 'dcmh' ? 'Khoa Kỹ thuật Xây dựng, ĐH Bách khoa TP.HCM' : 'Ảnh chụp đề của Khoa Kỹ thuật Xây dựng, ĐH Bách khoa TP.HCM';
+const nguon = id => /^ceac/.test(id) ? 'Tài liệu bài tập của CEAC - Học thuật Xây dựng Bách khoa, Ban Học thuật, 2026' : /^c\d$/.test(id) ? SLIDE : id === 'bangthep' ? 'Người soạn: ThS. Trần Tiến Đắc' : id === 'dcmh' ? 'Khoa Kỹ thuật Xây dựng, ĐH Bách khoa TP.HCM' : 'Ảnh chụp đề của Khoa Kỹ thuật Xây dựng, ĐH Bách khoa TP.HCM';
 /* sách Võ Bá Tầm: trang PDF = trang in trừ 2 */
 const VBT = [['Uốn, chữ nhật', 61], ['Bài tập chữ nhật', 70], ['Chữ T', 88], ['Lực cắt', 120], ['Bài tập cắt', 133], ['Nén đúng tâm', 161], ['Nén lệch tâm', 171], ['Biểu đồ tương tác', 209], ['Kéo', 223], ['Nứt, võng', 237], ['Uốn xoắn', 264]];
 const kd = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase(), html = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -42,11 +43,11 @@ async function veTim() {
   if (r.some(x => x.d)) r.splice(0, r.length, ...r.filter(x => x.d)); // có trang chứa đúng cụm thì chỉ hiện các trang đó
   r.sort((a, b) => b.d - a.d); o.innerHTML = r.length ? `<p class="mo">${r.length} trang có chữ này${r.length > 24 ? ', hiện 24 trang đầu' : ''}.</p><ul class="kq">${r.slice(0, 24).map(x => `<li>${A(x.id, x.i, `<b>${html(SACH[x.id].ten)}, trang ${x.i}</b>`)}${x.c ? `<span class="mo">… ${html(x.c)} …</span>` : ''}</li>`).join('')}</ul>` : '<p class="mo">Không thấy. Thử từ ngắn hơn, ví dụ “uốn dọc”. Chữ nằm trong hình hoặc công thức thì không tìm được.</p>';
 }
-const oTim = () => `<div class="tim"><input id="tim-sach" type="search" placeholder="Tìm trong slide: uốn dọc, cốt đai, neo…" aria-label="Tìm chữ trong tủ sách" value="${html(tim)}"></div><div id="kq-sach" aria-live="polite"></div>`;
+const oTim = () => `<div class="tim"><input id="tim-sach" type="search" placeholder="Tìm trong slide, CEAC: uốn dọc, cốt đai, neo…" aria-label="Tìm chữ trong tủ sách" value="${html(tim)}"></div><div id="kq-sach" aria-live="polite"></div>`;
 
 const ke = () => `<section class="the tu-sach" id="tu-sach"><h2>Tủ sách</h2><p class="mo">Bấm vào là đọc ngay trong web, không cần tải về.${ngoai ? ' Bản này không kèm ảnh slide nên sẽ mở sang web chính, cần có mạng.' : ''}</p>${ngoai ? '' : oTim()}
   ${BO.map(([n, ds]) => `<h3>${n}</h3><div class="gay">${ds.map(([id, ten, t]) => `<a class="cuon ${/^c\d$/.test(id) ? 'sl' : ''}" href="${lk(id)}><b>${ten}</b><span>${t} trang</span></a>`).join('')}</div>`).join('')}
-  <h3>Kệ riêng: sách có bản quyền</h3><p>Sách <b>Kết cấu bê tông cốt thép, tập 1 (Võ Bá Tầm)</b> và tài liệu CEAC có bản quyền nên không đăng lên web. Bạn chọn file có sẵn trên máy, lần sau vào web là đọc tiếp được. File chỉ nằm trong trình duyệt này, <b>không gửi đi đâu</b>.</p>
+  <h3>Kệ riêng: sách có bản quyền</h3><p>Sách <b>Kết cấu bê tông cốt thép, tập 1 (Võ Bá Tầm)</b> có bản quyền nên không đăng lên web. Bạn chọn file có sẵn trên máy, lần sau vào web là đọc tiếp được. File chỉ nằm trong trình duyệt này, <b>không gửi đi đâu</b>.</p>
   <label class="nut chinh chon-file">Chọn file PDF trên máy<input type="file" id="them-sach" accept="application/pdf,.pdf" multiple></label><div id="ke-rieng"></div><div id="khung-pdf"></div>
   <p class="nho-chu mo">Sách Võ Bá Tầm viết theo TCXDVN 356:2005. Lấy cách làm, đừng chép hệ số: đề thi theo TCVN 5574:2018.</p></section>`;
 
@@ -72,7 +73,7 @@ window.TU_SACH = {
   doc(khung, d) { const [id, n] = d.split('-'); const ve = () => doc(khung, id, +n); window.CO_SACH ? ve() : napChu().then(ve, ve); },
   sauKe() { veKe(); if (tim) veTim(); }, dong() { if (quanSat) quanSat.disconnect(); quanSat = null; },
   /* “C6 tr.14, 16–18” trong lời giải thành chỗ bấm được */
-  noi: t => t.replace(/\bC([1-8]) tr\.(\d+(?:[–-]\d+)?(?:, \d+(?:[–-]\d+)?)*)/g, (x, c, ds) => { const [dau, ...con] = ds.split(', '), mot = (y, chu) => A('c' + c, parseInt(y), chu); return [mot(dau, `C${c} tr.${dau}`), ...con.map(y => mot(y, y))].join(', '); })
+  noi: t => t.replace(/CEAC,? chương ([1-8]),? (tr\.|trang )(\d+)/g, (x, c, _, p) => A('ceac' + c, p, x)).replace(/\bC([1-8]) tr\.(\d+(?:[–-]\d+)?(?:, \d+(?:[–-]\d+)?)*)/g, (x, c, ds) => { const [dau, ...con] = ds.split(', '), mot = (y, chu) => A('c' + c, parseInt(y), chu); return [mot(dau, `C${c} tr.${dau}`), ...con.map(y => mot(y, y))].join(', '); })
 };
 document.addEventListener('input', e => { if (e.target.id === 'tim-sach') { tim = e.target.value; clearTimeout(veTim.t); veTim.t = setTimeout(veTim, 200); } });
 document.addEventListener('change', async e => { if (e.target.id !== 'them-sach') return; const o = document.querySelector('#ke-rieng'); for (const f of e.target.files) try { await kho('readwrite', s => s.put(f, f.name.normalize('NFC'))); } catch (x) { o.innerHTML = '<p class="mo">Không cất được file, có thể trình duyệt hết chỗ.</p>'; return; } e.target.value = ''; veKe(); });
