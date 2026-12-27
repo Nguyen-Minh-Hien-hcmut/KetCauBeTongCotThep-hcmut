@@ -4,7 +4,7 @@
 'use strict';
 const SUPPORT_CONFIG = {
   bankId: '970422', nganHang: 'MB Bank', soTaiKhoan: '0859112187', chuTaiKhoan: 'NGUYEN MINH HIEN',
-  noiDung: 'MIGOI', ten: 'Nguyễn Minh Hiển', lienHe: { chu: 'GitHub', link: 'https://github.com/Nguyen-Minh-Hien-hcmut' },
+  noiDung: 'MIGOI', lienHe: [{ chu: 'SĐT/Z.a.l.o: 0859112187', link: 'https://zalo.me/0859112187' }, { chu: 'FB', link: 'https://www.facebook.com/share/1GYokdGH3K/?mibextid=wwXIfr' }],
   mucChon: 25000, nghiNgay: 7,
   muc: [
     { tien: 99000, ten: '👑 Đại gia bao mì cả tuần', moTa: '“Mức này mình xúc động ngang qua môn 😭”', gon: true },
@@ -44,8 +44,8 @@ dialog{width:min(460px,calc(100vw - 16px));max-height:calc(100dvh - 16px);margin
 .m.gon{min-height:44px;padding:5px 12px}.m.gon b{font-size:15px;font-weight:400}.m.goi{background:var(--o);border:2px solid var(--nhan);padding:12px}.m.goi b{font-size:18px}
 .m em{font-style:normal;font-size:13px;font-weight:700;padding:1px 8px;border-radius:9px;margin-left:6px;background:var(--nhan);color:var(--nhanchu);white-space:nowrap}.m[aria-pressed=true]{box-shadow:0 0 0 3px var(--chu)}
 .qr{display:grid;justify-items:center;gap:8px}.qr img{width:min(250px,72vw);aspect-ratio:540/640;object-fit:contain;background:#fff;border-radius:8px}.loi{padding:12px;border:1px solid var(--vien);border-radius:8px}
-dl{display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;margin:0;padding:10px 12px;border-radius:8px;background:var(--o)}dt{color:var(--phu);font-size:14px}dd{margin:0;font-weight:700;overflow-wrap:anywhere}dl .nut{padding:4px 10px;font-size:14px}dd.r{grid-column:2/-1}
-.hang{display:flex;flex-wrap:wrap;gap:8px}.hang .nut{flex:1 1 auto}.the{border:1px solid var(--vien);border-left:6px solid var(--nhan);border-radius:8px;background:var(--nen);padding:14px;display:grid;gap:10px;margin:14px 0}
+dl{display:grid;grid-template-columns:auto 1fr auto;gap:6px 8px;align-items:center;margin:0;padding:10px 8px;border-radius:8px;background:var(--o)}dt{color:var(--phu);font-size:14px}dd{margin:0;font-weight:700;white-space:nowrap}dl .nut{padding:4px 6px;font-size:14px}dd.r{grid-column:2/-1}
+.hang{display:flex;flex-wrap:wrap;gap:8px}.hang .nut{flex:1 1 auto}a.nut{text-align:center;text-decoration:none}.the{border:1px solid var(--vien);border-left:6px solid var(--nhan);border-radius:8px;background:var(--nen);padding:14px;display:grid;gap:10px;margin:14px 0}
 [hidden]{display:none!important}@media(prefers-reduced-motion:reduce){.nhun .mo{animation:none}}@media print{.g{display:none}}`;
 const tao = html => { const h = document.createElement('div'); h.className = 'ung-ho'; h.attachShadow({ mode: 'open' }).innerHTML = `<style>${CSS}</style><div class="g">${html}</div>`; return h; };
 
@@ -61,7 +61,7 @@ const goc = tao(`<div class="noi"><div class="chu" role="note" hidden>Mời ngư
 <div class="qr"><img alt=""><p class="loi" hidden>Chưa tải được mã QR. Bạn chuyển theo thông tin bên dưới nhé.</p><button type="button" class="nut" data-luu>Lưu ảnh QR</button><p class="phu">Muốn mình nhắn cảm ơn riêng? Thêm tên bạn vào nội dung chuyển khoản nha 🫶</p></div>
 <dl><dt>Ngân hàng</dt><dd class="r">${C.nganHang}</dd><dt>Chủ TK</dt><dd class="r">${C.chuTaiKhoan}</dd><dt>Số TK</dt><dd>${C.soTaiKhoan}</dd><button type="button" class="nut" data-chep="${C.soTaiKhoan}" aria-label="Sao chép số tài khoản">Sao chép</button><dt>Nội dung</dt><dd>${C.noiDung}</dd><button type="button" class="nut" data-chep="${C.noiDung}" aria-label="Sao chép nội dung">Sao chép</button><dt>Số tiền</dt><dd class="r" data-so></dd></dl>
 <button type="button" class="nut c" data-xong>Mình đã chuyển</button><p class="on" role="status" hidden>Bạn vừa làm một việc rất đẳng cấp 😌 Cảm ơn bạn đã giữ web này sáng đèn cho những người học sau.</p>
-<p class="phu">Người làm web: ${C.ten}. Liên hệ: <a href="${C.lienHe.link}" target="_blank" rel="noopener">${C.lienHe.chu}</a></p></div></dialog>`);
+<p class="phu">Liên hệ người làm web</p><div class="hang">${C.lienHe.map(l => `<a class="nut" href="${l.link}" target="_blank" rel="noopener">${l.chu}</a>`).join('')}</div></div></dialog>`);
 const $ = s => goc.shadowRoot.querySelector(s), hop = $('dialog'), anh = $('.qr img'), chu = $('.chu'); let muc = C.mucChon;
 
 function chon(n) {
