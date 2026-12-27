@@ -10,7 +10,8 @@ const SUPPORT_CONFIG = {
     { tien: 99000, ten: '👑 Đại gia bao mì cả tuần', moTa: '“Mức này mình xúc động ngang qua môn 😭”', gon: true },
     { tien: 50000, ten: '🍲 Tô phở có thịt', moTa: '“Sự kiện hiếm trong tháng”' },
     { tien: 25000, ten: '☕ Ly cà phê hồi sinh', moTa: '“Đổi lấy một buổi sửa lỗi”', nhan: 'Gợi ý' },
-    { tien: 5000, ten: '🥚 Quả trứng thả mì', moTa: '“Nhỏ mà ấm lòng”' }
+    { tien: 5000, ten: '🥚 Quả trứng thả mì', moTa: '“Nhỏ mà ấm lòng”' },
+    { tien: 0, ten: '🧧 Lì xì tùy tâm', moTa: '“Lấy hên cho cả hai đứa mùa thi này”', so: 'Số tùy bạn' } // tien: 0 = QR không ghi sẵn số tiền
   ],
   /* ---- phần riêng của web này ---- */
   mau: { nen: 'var(--bg-surface-solid)', chu: 'var(--text-primary)', phu: 'var(--text-secondary)', vien: 'var(--border-strong)', o: 'var(--bg-elevated)', nhan: '#F5BC0B', nhanChu: '#1B1B1B' }, // theo màu của trang, cả nền tối
@@ -42,21 +43,20 @@ dialog{width:min(460px,calc(100vw - 16px));max-height:calc(100dvh - 16px);margin
 .mucs{display:grid;gap:8px}.m{position:relative;display:grid;grid-template-columns:1fr auto;gap:0 10px;width:100%;min-height:52px;padding:8px 12px;text-align:left;border:1px solid var(--vien);border-radius:8px;background:var(--nen)}.m b{font-size:16px}.m i{grid-column:1/-1;font-style:normal;font-size:14px;color:var(--phu)}
 .m.gon{min-height:44px;padding:5px 12px}.m.gon b{font-size:15px;font-weight:400}.m.goi{background:var(--o);border:2px solid var(--nhan);padding:12px}.m.goi b{font-size:18px}
 .m em{font-style:normal;font-size:13px;font-weight:700;padding:1px 8px;border-radius:9px;margin-left:6px;background:var(--nhan);color:var(--nhanchu);white-space:nowrap}.m[aria-pressed=true]{box-shadow:0 0 0 3px var(--chu)}
-.lk{justify-self:center;min-height:44px;padding:4px 10px;border:0;background:none;text-decoration:underline;font-size:15px}.lk[aria-pressed=true]{font-weight:700}
 .qr{display:grid;justify-items:center;gap:8px}.qr img{width:min(250px,72vw);aspect-ratio:540/640;object-fit:contain;background:#fff;border-radius:8px}.loi{padding:12px;border:1px solid var(--vien);border-radius:8px}
 dl{display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;margin:0;padding:10px 12px;border-radius:8px;background:var(--o)}dt{color:var(--phu);font-size:14px}dd{margin:0;font-weight:700;overflow-wrap:anywhere}dl .nut{padding:4px 10px;font-size:14px}dd.r{grid-column:2/-1}
 .hang{display:flex;flex-wrap:wrap;gap:8px}.hang .nut{flex:1 1 auto}.the{border:1px solid var(--vien);border-left:6px solid var(--nhan);border-radius:8px;background:var(--nen);padding:14px;display:grid;gap:10px;margin:14px 0}
 [hidden]{display:none!important}@media(prefers-reduced-motion:reduce){.nhun .mo{animation:none}}@media print{.g{display:none}}`;
 const tao = html => { const h = document.createElement('div'); h.className = 'ung-ho'; h.attachShadow({ mode: 'open' }).innerHTML = `<style>${CSS}</style><div class="g">${html}</div>`; return h; };
 
-const goc = tao(`<div class="noi"><div class="chu" role="note" hidden>Hãy cứu đói người làm web bằng mì gói và cà phê! 🍜☕<button type="button" class="x" aria-label="Đóng chú thích">×</button></div><button type="button" class="mo" aria-haspopup="dialog" aria-label="Ủng hộ người làm web">🍜<span> Ủng hộ</span></button></div>
+const goc = tao(`<div class="noi"><div class="chu" role="note" hidden>Mời người làm web gói mì, ly cà phê nhé! 🍜☕<button type="button" class="x" aria-label="Đóng chú thích">×</button></div><button type="button" class="mo" aria-haspopup="dialog" aria-label="Ủng hộ người làm web">🍜<span> Ủng hộ</span></button></div>
 <dialog aria-labelledby="td"><div class="than"><button type="button" class="x" data-dong aria-label="Đóng">×</button>
-<h2 id="td" tabindex="-1" autofocus>Một sinh vật đang sống bằng mì gói cần bạn 🥺</h2>
+<h2 id="td" tabindex="-1" autofocus>Góc mì gói của người làm web 🍜</h2>
 <p>Web này miễn phí với bạn. Với mình thì nó 'tính phí' bằng những đêm gõ công thức, sửa lỗi và hâm lại ly cà phê lần thứ ba.</p>
-<p>Nếu nó vừa giúp bạn gỡ được một câu khó, mời mình một gói mì nhé. Bạn bớt áy náy, mình bớt đói, web sống thêm một mùa thi. Huề cả làng, mà bạn thì được tiếng hào phóng ✨</p>
-<p class="phu">Trả tùy tâm cho thứ bạn đã dùng. Không ủng hộ vẫn học đầy đủ như thường, mình vẫn thương 🫶</p>
-<p>Để làm web này, mình đã bỏ 578.000đ mua gói AI Pro. Mỗi gói mì của bạn gỡ lại một chút 🥲</p>
-<div class="mucs" role="group" aria-label="Chọn mức">${C.muc.map(m => `<button type="button" class="m${m.gon ? ' gon' : ''}${m.nhan ? ' goi' : ''}" data-tien="${m.tien}"><b>${m.ten}${m.nhan ? `<em>${m.nhan}</em>` : ''}</b><b>${tien(m.tien)}</b><i>${m.moTa}</i></button>`).join('')}<button type="button" class="lk" data-tien="0">Số khác tùy tâm</button></div>
+<p>Bạn gỡ được một câu khó ở đây là mình vui rồi. Hôm nào tiện thì mời mình một gói mì, coi như hai đứa ngồi chung bàn, vừa ăn vừa than đề khó 🍜</p>
+<p class="phu">Không ủng hộ cũng không sao cả. Web vẫn mở đầy đủ cho bạn, cứ học thoải mái nhé 🫶</p>
+<p>Nói nhỏ cho minh bạch: web được làm với gói AI Pro 578.000đ. Gói mì nào cũng góp vào khoản này 🛠️</p>
+<div class="mucs" role="group" aria-label="Chọn mức">${C.muc.map(m => `<button type="button" class="m${m.gon ? ' gon' : ''}${m.nhan ? ' goi' : ''}" data-tien="${m.tien}"><b>${m.ten}${m.nhan ? `<em>${m.nhan}</em>` : ''}</b><b>${m.so || tien(m.tien)}</b><i>${m.moTa}</i></button>`).join('')}</div>
 <p class="phu">Bao nhiêu cũng quý, 5.000đ mình cũng vui cả buổi 🥹</p>
 <div class="qr"><img alt=""><p class="loi" hidden>Chưa tải được mã QR. Bạn chuyển theo thông tin bên dưới nhé.</p><button type="button" class="nut" data-luu>Lưu ảnh QR</button><p class="phu">Muốn mình nhắn cảm ơn riêng? Thêm tên bạn vào nội dung chuyển khoản nha 🫶</p></div>
 <dl><dt>Ngân hàng</dt><dd class="r">${C.nganHang}</dd><dt>Chủ TK</dt><dd class="r">${C.chuTaiKhoan}</dd><dt>Số TK</dt><dd>${C.soTaiKhoan}</dd><button type="button" class="nut" data-chep="${C.soTaiKhoan}" aria-label="Sao chép số tài khoản">Sao chép</button><dt>Nội dung</dt><dd>${C.noiDung}</dd><button type="button" class="nut" data-chep="${C.noiDung}" aria-label="Sao chép nội dung">Sao chép</button><dt>Số tiền</dt><dd class="r" data-so></dd></dl>
